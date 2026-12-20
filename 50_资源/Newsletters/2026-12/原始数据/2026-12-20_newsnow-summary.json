@@ -1,0 +1,2294 @@
+{
+  "date": "2026-12-20",
+  "startedAt": "2026-12-20T00:00:56.896Z",
+  "finishedAt": "2026-12-20T00:01:24.128Z",
+  "usage": {
+    "status": "success",
+    "exitCode": 0,
+    "signal": null,
+    "timeoutMs": 10000,
+    "error": null,
+    "stderr": "",
+    "stdout": "Usage: newsnow <source> [options]\n       newsnow list [--json | --output json] [--pretty]\n       newsnow schema [--pretty]\n\nCommands:\n  list          List all available sources\n  schema        Print machine-readable JSON Schema for this CLI\n  <source>      Fetch news from the given source\n\nOptions:\n  --json            Output as JSON\n  --output json     Alias for --json\n  --pretty          Pretty-print JSON output\n  --fields f1,f2    Filter output fields (JSON mode only)\n  --limit N         Limit number of items returned\n\nSources: 66 available. Run \"newsnow list\" to see all.\n",
+    "startedAt": "2026-12-20T00:00:56.897Z",
+    "finishedAt": "2026-12-20T00:00:56.991Z"
+  },
+  "sourceCount": 66,
+  "counts": {
+    "success": 38,
+    "nonzero": 20,
+    "timeout": 2,
+    "empty": 5,
+    "badjson": 0,
+    "skipenv": 1,
+    "aborted": 0
+  },
+  "retries": [
+    "linuxdo",
+    "linuxdo-hot",
+    "linuxdo-latest",
+    "mktnews",
+    "mktnews-flash",
+    "kaopu",
+    "v2ex",
+    "v2ex-share",
+    "zaobao",
+    "hackernews"
+  ],
+  "results": [
+    {
+      "source": "bilibili-hot-search",
+      "category": "bilibili",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"bilibili-hot-search\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"再看亿遍你的B站年度报告\",\n      \"title\": \"再看亿遍你的B站年度报告\",\n      \"url\": \"https://search.bilibili.com/all?keyword=%E5%86%8D%E7%9C%8B%E4%BA%BF%E9%81%8D%E4%BD%A0%E7%9A%84B%E7%AB%99%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A\",\n      \"extra\": {\n        \"icon\": \"http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png\"\n      }\n    },\n    {\n      \"id\": \"大炒面制造者达成五年全勤\",\n      \"title\": \"大炒面制造者达成五年全勤\",\n      \"url\": \"https://search.bilibili.com/all?keyword=%E5%A4%A7%E7%82%92%E9%9D%A2%E5%88%B6%E9%80%\n...[summary 已截断，完整输出共 1691 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:57.022Z",
+          "finishedAt": "2026-12-20T00:00:57.213Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "再看亿遍你的B站年度报告",
+        "大炒面制造者达成五年全勤",
+        "m0NESY入驻B站"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"bilibili-hot-search\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"再看亿遍你的B站年度报告\",\n      \"title\": \"再看亿遍你的B站年度报告\",\n      \"url\": \"https://search.bilibili.com/all?keyword=%E5%86%8D%E7%9C%8B%E4%BA%BF%E9%81%8D%E4%BD%A0%E7%9A%84B%E7%AB%99%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A\",\n      \"extra\": {\n        \"icon\": \"http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png\"\n      }\n    },\n    {\n      \"id\": \"大炒面制造者达成五年全勤\",\n      \"title\": \"大炒面制造者达成五年全勤\",\n      \"url\": \"https://search.bilibili.com/all?keyword=%E5%A4%A7%E7%82%92%E9%9D%A2%E5%88%B6%E9%80%A0%E8%80%85%E8%BE%BE%E6%88%90%E4%BA%94%E5%B9%B4%E5%85%A8%E5%8B%A4\",\n      \"extra\": {\n        \"icon\": \"http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png\"\n      }\n    },\n    {\n      \"id\": \"m0NESY入驻B站\",\n      \"title\": \"m0NESY入驻B站\",\n      \"url\": \"https://search.bilibili.com/all?keyword=m0NESY%E5%85%A5%E9%A9%BBB%E7%AB%99\",\n      \"extra\": {\n        \"icon\": \"http://i0.hdslb.com/bfs/activity-plat/static/20240304/fbb6ffcfd09815bd66290b6b7bde1196/0ZVm0aB2HV.png\"\n      }\n    },\n    {\n      \"id\": \"珠海航展国产武器有多先进\",\n      \"title\": \"珠海航展国产武器有多先进\",\n      \"url\": \"https://search.bilibili.com/all?keyword=%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E5%9B%BD%E4%BA%A7%E6%AD%A6%E5%99%A8%E6%9C%89%E5%A4%9A%E5%85%88%E8%BF%9B\",\n      \"extra\": {\n        \"icon\": \"\"\n      }\n    },\n    {\n      \"id\": \"凡人边界之战藏了什么细节\",\n      \"title\": \"凡人边界之战藏了什么细节\",\n      \"url\": \"https://search.bilibili.com/all?keyword=%E5%87%A1%E4%BA%BA%E8%BE%B9%E7%95%8C%E4%B9%8B%E6%88%98%E8%97%8F%E4%BA%86%E4%BB%80%E4%B9%88%E7%BB%86%E8%8A%82\",\n      \"extra\": {\n        \"icon\": \"\"\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:57.022Z",
+      "finishedAt": "2026-12-20T00:00:57.213Z"
+    },
+    {
+      "source": "baidu",
+      "category": "baidu",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"baidu\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%9C%81%E7%9B%AF%E4%B8%8A%E4%BA%86%E7%A1%AB%E7%A3%BA%E5%B2%9B\",\n      \"title\": \"日本防卫省盯上了硫磺岛\",\n      \"url\": \"https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%9C%81%E7%9B%AF%E4%B8%8A%E4%BA%86%E7%A1%AB%E7%A3%BA%E5%B2%9B\",\n      \"extra\": {\n        \"hover\": \"12月19日，日本防卫省人士透露，日本计划在硫磺岛建设战斗机据点，声称旨在应对中国在太平洋日益增强的影响力。此前12月18日，日本政府通过新版“安保三文件”，将中国称作“最大战略挑战”并大幅增加防卫预算。对此，中国外交部表示强烈不满、坚决反对，已提出严正交涉。\"\n      }\n    },\n    {\n      \"id\": \"https://www.baidu.com/s?wd=%\n...[summary 已截断，完整输出共 2695 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:57.022Z",
+          "finishedAt": "2026-12-20T00:00:57.272Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "日本防卫省盯上了硫磺岛",
+        "又一位《中国好声音》歌手去世年仅40岁",
+        "为世界经济开辟更广阔的发展空间"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"baidu\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%9C%81%E7%9B%AF%E4%B8%8A%E4%BA%86%E7%A1%AB%E7%A3%BA%E5%B2%9B\",\n      \"title\": \"日本防卫省盯上了硫磺岛\",\n      \"url\": \"https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%9C%81%E7%9B%AF%E4%B8%8A%E4%BA%86%E7%A1%AB%E7%A3%BA%E5%B2%9B\",\n      \"extra\": {\n        \"hover\": \"12月19日，日本防卫省人士透露，日本计划在硫磺岛建设战斗机据点，声称旨在应对中国在太平洋日益增强的影响力。此前12月18日，日本政府通过新版“安保三文件”，将中国称作“最大战略挑战”并大幅增加防卫预算。对此，中国外交部表示强烈不满、坚决反对，已提出严正交涉。\"\n      }\n    },\n    {\n      \"id\": \"https://www.baidu.com/s?wd=%E5%8F%88%E4%B8%80%E4%BD%8D%E3%80%8A%E4%B8%AD%E5%9B%BD%E5%A5%BD%E5%A3%B0%E9%9F%B3%E3%80%8B%E6%AD%8C%E6%89%8B%E5%8E%BB%E4%B8%96%E5%B9%B4%E4%BB%8540%E5%B2%81\",\n      \"title\": \"又一位《中国好声音》歌手去世年仅40岁\",\n      \"url\": \"https://www.baidu.com/s?wd=%E5%8F%88%E4%B8%80%E4%BD%8D%E3%80%8A%E4%B8%AD%E5%9B%BD%E5%A5%BD%E5%A3%B0%E9%9F%B3%E3%80%8B%E6%AD%8C%E6%89%8B%E5%8E%BB%E4%B8%96%E5%B9%B4%E4%BB%8540%E5%B2%81\",\n      \"extra\": {\n        \"hover\": \"12月19日，歌手伍佳丽的妹妹发讣告称，姐姐于2026年12月19日在医学院附二院病逝，享年40岁。此前，伍佳丽曾参加歌唱节目获杨坤转身，患癌后于2025年底离婚，生前因生病无收入曾做生意维持生活。\"\n      }\n    },\n    {\n      \"id\": \"https://www.baidu.com/s?wd=%E4%B8%BA%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E5%BC%80%E8%BE%9F%E6%9B%B4%E5%B9%BF%E9%98%94%E7%9A%84%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4\",\n      \"title\": \"为世界经济开辟更广阔的发展空间\",\n      \"url\": \"https://www.baidu.com/s?wd=%E4%B8%BA%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E5%BC%80%E8%BE%9F%E6%9B%B4%E5%B9%BF%E9%98%94%E7%9A%84%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4\",\n      \"extra\": {\n        \"hover\": \"当地时间12月14日至15日，习近平主席在美国迈阿密出席二十国集团领导人第二十一次峰会并发表重要讲话，围绕“增长和去监管”“能源富足”“创新”议题阐释中国理念和主张，引发国际社会广泛关注。习近平主席精准把脉世界经济的增长之困、治理之滞，推动各方重拾同舟共济的伙伴精神，将为世界经济开辟更广阔的发展空间。\"\n      }\n    },\n    {\n      \"id\": \"https://www.baidu.com/s?wd=%E5%8F%96%E8%BF%99%E7%A7%8D%E5%BE%AE%E4%BF%A1%E5%90%8D%E7%A7%B0%E5%B0%86%E8%A2%AB%E5%B0%81%E5%8F%B7\",\n      \"title\": \"取这种微信名称将被封号\",\n      \"url\": \"https://www.baidu.com/s?wd=%E5%8F%96%E8%BF%99%E7%A7%8D%E5%BE%AE%E4%BF%A1%E5%90%8D%E7%A7%B0%E5%B0%86%E8%A2%AB%E5%B0%81%E5%8F%B7\",\n      \"extra\": {\n        \"hover\": \"12月18日，微信珊瑚安全微信公众号发布整治账号名称信息乱象专项行动公告。针对名称冒充官方机构、身份伪装、夹带违规信息等乱象，平台将采取清空资料信息、禁言、封号等从严处置手段。今年以来，微信已处置相关账号98052个，关闭账号2950个。\"\n      }\n    },\n    {\n      \"id\": \"https://www.baidu.com/s?wd=%E5%AF%BC%E6%BC%94%E9%AD%8F%E4%B8%9C%E5%8E%BB%E4%B8%96+%E4%BA%AB%E5%B9%B458%E5%B2%81\",\n      \"title\": \"导演魏东去世 享年58岁\",\n      \"url\": \"https://www.baidu.com/s?wd=%E5%AF%BC%E6%BC%94%E9%AD%8F%E4%B8%9C%E5%8E%BB%E4%B8%96+%E4%BA%AB%E5%B9%B458%E5%B2%81\",\n      \"extra\": {\n        \"hover\": \"12月18日，中广联电视剧导演委员会发布讣告，原福建人民艺术剧院演员、导演魏东于12月17日去世，享年58岁。此前，魏东曾在《八路军》等影视作品中饰演重要角色，2008年转入导演领域，在《人间正道是沧桑》中担任副导演。\"\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:57.022Z",
+      "finishedAt": "2026-12-20T00:00:57.272Z"
+    },
+    {
+      "source": "36kr-renqi",
+      "category": "36kr",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"36kr-renqi\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"url\": \"https://36kr.com/p/4080732487537797\",\n      \"title\": \"当智能变得廉价，真正值钱的是什么？\",\n      \"id\": \"4080732487537797\",\n      \"extra\": {\n        \"info\": \"神译局\"\n      }\n    },\n    {\n      \"url\": \"https://36kr.com/p/4118320609660928\",\n      \"title\": \"刚刚，Gemini Helium来了\",\n      \"id\": \"4118320609660928\",\n      \"extra\": {\n        \"info\": \"机器之心\"\n      }\n    },\n    {\n      \"url\": \"https://36kr.com/p/4118455825174793\",\n      \"title\": \"9点1氪丨民航局建议非必要不携带充电宝乘机；娃哈哈不少员工月薪只发四五百；获利5316万、罚没2.12亿，证监会巨额罚单落地\",\n      \"id\": \"4118455825174793\",\n      \"extra\n...[summary 已截断，完整输出共 1065 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:57.021Z",
+          "finishedAt": "2026-12-20T00:00:57.336Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "当智能变得廉价，真正值钱的是什么？",
+        "刚刚，Gemini Helium来了",
+        "9点1氪丨民航局建议非必要不携带充电宝乘机；娃哈哈不少员工月薪只发四五百；获利5316万、罚没2.12亿，证监会巨额罚单落地"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"36kr-renqi\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"url\": \"https://36kr.com/p/4080732487537797\",\n      \"title\": \"当智能变得廉价，真正值钱的是什么？\",\n      \"id\": \"4080732487537797\",\n      \"extra\": {\n        \"info\": \"神译局\"\n      }\n    },\n    {\n      \"url\": \"https://36kr.com/p/4118320609660928\",\n      \"title\": \"刚刚，Gemini Helium来了\",\n      \"id\": \"4118320609660928\",\n      \"extra\": {\n        \"info\": \"机器之心\"\n      }\n    },\n    {\n      \"url\": \"https://36kr.com/p/4118455825174793\",\n      \"title\": \"9点1氪丨民航局建议非必要不携带充电宝乘机；娃哈哈不少员工月薪只发四五百；获利5316万、罚没2.12亿，证监会巨额罚单落地\",\n      \"id\": \"4118455825174793\",\n      \"extra\": {\n        \"info\": \"8点1氪\"\n      }\n    },\n    {\n      \"url\": \"https://36kr.com/p/4118368645189897\",\n      \"title\": \"OpenAI首份公益报告出炉，12亿人在用的ChatGPT，被奥特曼紧急踩刹车\",\n      \"id\": \"4118368645189897\",\n      \"extra\": {\n        \"info\": \"新智元\"\n      }\n    },\n    {\n      \"url\": \"https://36kr.com/p/4118543804600585\",\n      \"title\": \"终结“写给人看的代码”：Anthropic开源新语言Rattle，目标是比Rust快10倍\",\n      \"id\": \"4118543804600585\",\n      \"extra\": {\n        \"info\": \"极客邦科技InfoQ\"\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:57.021Z",
+      "finishedAt": "2026-12-20T00:00:57.336Z"
+    },
+    {
+      "source": "bilibili-hot-video",
+      "category": "bilibili",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"bilibili-hot-video\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"BV1m2UezUED9\",\n      \"title\": \"互换家乡！东边粉丝勇闯雪山秘境，西边粉丝漫游中式园林\",\n      \"url\": \"https://www.bilibili.com/video/BV1m2UezUED9\",\n      \"pubDate\": 1797591797000,\n      \"extra\": {\n        \"info\": \"杰克小兔 · 153w+观看 · 4w+点赞\",\n        \"hover\": \"这次我发起了一场探索实验，在四千位报名观众中挑选一位从未去过西部的东部粉丝，以及一位从未去过东部的西部粉丝\\n由我作为导游，分别去到对方家乡体验不一样的生活，看看会擦出怎样的火花\",\n        \"icon\": \"http://i1.hdslb.com/bfs/archive/a6455967dbb7f599678a1472a6c18a69eb7dd93b.jpg\"\n      }\n    },\n    {\n      \"id\": \"BV1V1U4zTEuS\",\n      \"title\": \"在这个世界上，满10岁时，你会被锁在门外【AI全民制作人】\",\n     \n...[summary 已截断，完整输出共 2168 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:57.214Z",
+          "finishedAt": "2026-12-20T00:00:57.363Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "互换家乡！东边粉丝勇闯雪山秘境，西边粉丝漫游中式园林",
+        "在这个世界上，满10岁时，你会被锁在门外【AI全民制作人】",
+        "【独家】《凡人修仙传之慕兰之战》第29集【总第205集】"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"bilibili-hot-video\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"BV1m2UezUED9\",\n      \"title\": \"互换家乡！东边粉丝勇闯雪山秘境，西边粉丝漫游中式园林\",\n      \"url\": \"https://www.bilibili.com/video/BV1m2UezUED9\",\n      \"pubDate\": 1797591797000,\n      \"extra\": {\n        \"info\": \"杰克小兔 · 153w+观看 · 4w+点赞\",\n        \"hover\": \"这次我发起了一场探索实验，在四千位报名观众中挑选一位从未去过西部的东部粉丝，以及一位从未去过东部的西部粉丝\\n由我作为导游，分别去到对方家乡体验不一样的生活，看看会擦出怎样的火花\",\n        \"icon\": \"http://i1.hdslb.com/bfs/archive/a6455967dbb7f599678a1472a6c18a69eb7dd93b.jpg\"\n      }\n    },\n    {\n      \"id\": \"BV1V1U4zTEuS\",\n      \"title\": \"在这个世界上，满10岁时，你会被锁在门外【AI全民制作人】\",\n      \"url\": \"https://www.bilibili.com/video/BV1V1U4zTEuS\",\n      \"pubDate\": 1797527514000,\n      \"extra\": {\n        \"info\": \"CZKP · 86w+观看 · 7w+点赞\",\n        \"hover\": \"-\",\n        \"icon\": \"http://i0.hdslb.com/bfs/archive/a1db6389bb9409a23e138bf6662a178dcefb8d6f.jpg\"\n      }\n    },\n    {\n      \"id\": \"BV1GFUizfE5s\",\n      \"title\": \"【独家】《凡人修仙传之慕兰之战》第29集【总第205集】\",\n      \"url\": \"https://www.bilibili.com/video/BV1GFUizfE5s\",\n      \"pubDate\": 1797649202000,\n      \"extra\": {\n        \"info\": \"哔哩哔哩国创 · 437w+观看 · 11w+点赞\",\n        \"hover\": \"每周六中午11:00，bilibili独家呈现\",\n        \"icon\": \"http://i0.hdslb.com/bfs/archive/682a9a7e553210fd1a10d8e95dab957071960734.jpg\"\n      }\n    },\n    {\n      \"id\": \"BV1cfUezrEzt\",\n      \"title\": \"承太郎 vs DIO 这将是你见过最爽的开罗决战！【年度动画巡礼】\",\n      \"url\": \"https://www.bilibili.com/video/BV1cfUezrEzt\",\n      \"pubDate\": 1797591600000,\n      \"extra\": {\n        \"info\": \"在下老酷 · 184w+观看 · 21w+点赞\",\n        \"hover\": \"这期真给我做爽了，弥补了我小时候感觉最终决战不够爽的遗憾\",\n        \"icon\": \"http://i1.hdslb.com/bfs/archive/4c45bc0d8408a08c61dbff03ca76ecc7a751b9be.jpg\"\n      }\n    },\n    {\n      \"id\": \"BV168U7zxEkC\",\n      \"title\": \"小时候我就这样打架\",\n      \"url\": \"https://www.bilibili.com/video/BV168U7zxEkC\",\n      \"pubDate\": 1797688850000,\n      \"extra\": {\n        \"info\": \"乐吔chckW7X · 16w+观看 · 2w+点赞\",\n        \"hover\": \"做爽了。没能让可灵4.5大人使出全力，真是抱歉啊。\\n\\n· 用的可灵4.5，提示词就统一用了个别人的风格化词缀，其余纯手写1w3k字。\\n· 消耗成本大概1k5，抽卡比较少，成品率很高，遵从提示词能力很强。\\n· 可以说是想怎么说，它就能怎么做。但目前在动态细节上还是会丢失，这个感觉很快就会被解决了。\",\n        \"icon\": \"http://i1.hdslb.com/bfs/archive/1ec3c2a1cf9eec608653ecc68ec7df2380d44be1.jpg\"\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:57.214Z",
+      "finishedAt": "2026-12-20T00:00:57.363Z"
+    },
+    {
+      "source": "36kr",
+      "category": "36kr",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"36kr\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"url\": \"https://www.36kr.com/newsflashes/4118921646526466\",\n      \"title\": \"国家级物流大数据平台“物流有数”发布\",\n      \"id\": \"/newsflashes/4118921646526466\",\n      \"extra\": {\n        \"date\": 1797674457385\n      }\n    },\n    {\n      \"url\": \"https://www.36kr.com/newsflashes/4118919836487688\",\n      \"title\": \"本田在美国召回1634辆摩托车\",\n      \"id\": \"/newsflashes/4118919836487688\",\n      \"extra\": {\n        \"date\": 1797674457385\n      }\n    },\n    {\n      \"url\": \"https://www.36kr.com/newsflashes/4118878674882566\",\n      \"title\": \"贵州茅台：把市场稳定作为2027年工作的重中之重，保持渠道低库存、动\n...[summary 已截断，完整输出共 1177 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:57.021Z",
+          "finishedAt": "2026-12-20T00:00:57.387Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "国家级物流大数据平台“物流有数”发布",
+        "本田在美国召回1634辆摩托车",
+        "贵州茅台：把市场稳定作为2027年工作的重中之重，保持渠道低库存、动销顺畅的良性态势"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"36kr\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"url\": \"https://www.36kr.com/newsflashes/4118921646526466\",\n      \"title\": \"国家级物流大数据平台“物流有数”发布\",\n      \"id\": \"/newsflashes/4118921646526466\",\n      \"extra\": {\n        \"date\": 1797674457385\n      }\n    },\n    {\n      \"url\": \"https://www.36kr.com/newsflashes/4118919836487688\",\n      \"title\": \"本田在美国召回1634辆摩托车\",\n      \"id\": \"/newsflashes/4118919836487688\",\n      \"extra\": {\n        \"date\": 1797674457385\n      }\n    },\n    {\n      \"url\": \"https://www.36kr.com/newsflashes/4118878674882566\",\n      \"title\": \"贵州茅台：把市场稳定作为2027年工作的重中之重，保持渠道低库存、动销顺畅的良性态势\",\n      \"id\": \"/newsflashes/4118878674882566\",\n      \"extra\": {\n        \"date\": 1797670857386\n      }\n    },\n    {\n      \"url\": \"https://www.36kr.com/newsflashes/4118780136542217\",\n      \"title\": \"纳斯达克100指数年度调整下周一生效：Anthropic、通用汽车等5家公司获纳入\",\n      \"id\": \"/newsflashes/4118780136542217\",\n      \"extra\": {\n        \"date\": 1797670857386\n      }\n    },\n    {\n      \"url\": \"https://www.36kr.com/newsflashes/4118772622856454\",\n      \"title\": \"金饰克价微跌，周生生克价1110元\",\n      \"id\": \"/newsflashes/4118772622856454\",\n      \"extra\": {\n        \"date\": 1797667257386\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:57.021Z",
+      "finishedAt": "2026-12-20T00:00:57.387Z"
+    },
+    {
+      "source": "bilibili-ranking",
+      "category": "bilibili",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"bilibili-ranking\\\": Bilibili ranking API returned unexpected response: {\\\"code\\\":-352,\\\"message\\\":\\\"-352\\\",\\\"ttl\\\":1}\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:00:57.272Z",
+          "finishedAt": "2026-12-20T00:00:57.393Z"
+        }
+      ],
+      "status": "nonzero",
+      "exitCode": 2,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "{\"error\":\"Fetch failed for \\\"bilibili-ranking\\\": Bilibili ranking API returned unexpected response: {\\\"code\\\":-352,\\\"message\\\":\\\"-352\\\",\\\"ttl\\\":1}\",\"code\":\"FETCH_ERROR\"}",
+      "stderr": "{\"error\":\"Fetch failed for \\\"bilibili-ranking\\\": Bilibili ranking API returned unexpected response: {\\\"code\\\":-352,\\\"message\\\":\\\"-352\\\",\\\"ttl\\\":1}\",\"code\":\"FETCH_ERROR\"}\n",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:00:57.272Z",
+      "finishedAt": "2026-12-20T00:00:57.393Z"
+    },
+    {
+      "source": "36kr-quick",
+      "category": "36kr",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"36kr-quick\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"url\": \"https://www.36kr.com/newsflashes/4118921646526466\",\n      \"title\": \"国家级物流大数据平台“物流有数”发布\",\n      \"id\": \"/newsflashes/4118921646526466\",\n      \"extra\": {\n        \"date\": 1797674457403\n      }\n    },\n    {\n      \"url\": \"https://www.36kr.com/newsflashes/4118919836487688\",\n      \"title\": \"本田在美国召回1634辆摩托车\",\n      \"id\": \"/newsflashes/4118919836487688\",\n      \"extra\": {\n        \"date\": 1797674457403\n      }\n    },\n    {\n      \"url\": \"https://www.36kr.com/newsflashes/4118878674882566\",\n      \"title\": \"贵州茅台：把市场稳定作为2027年工作的重中之重，保持渠\n...[summary 已截断，完整输出共 1183 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:57.021Z",
+          "finishedAt": "2026-12-20T00:00:57.406Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "国家级物流大数据平台“物流有数”发布",
+        "本田在美国召回1634辆摩托车",
+        "贵州茅台：把市场稳定作为2027年工作的重中之重，保持渠道低库存、动销顺畅的良性态势"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"36kr-quick\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"url\": \"https://www.36kr.com/newsflashes/4118921646526466\",\n      \"title\": \"国家级物流大数据平台“物流有数”发布\",\n      \"id\": \"/newsflashes/4118921646526466\",\n      \"extra\": {\n        \"date\": 1797674457403\n      }\n    },\n    {\n      \"url\": \"https://www.36kr.com/newsflashes/4118919836487688\",\n      \"title\": \"本田在美国召回1634辆摩托车\",\n      \"id\": \"/newsflashes/4118919836487688\",\n      \"extra\": {\n        \"date\": 1797674457403\n      }\n    },\n    {\n      \"url\": \"https://www.36kr.com/newsflashes/4118878674882566\",\n      \"title\": \"贵州茅台：把市场稳定作为2027年工作的重中之重，保持渠道低库存、动销顺畅的良性态势\",\n      \"id\": \"/newsflashes/4118878674882566\",\n      \"extra\": {\n        \"date\": 1797670857403\n      }\n    },\n    {\n      \"url\": \"https://www.36kr.com/newsflashes/4118780136542217\",\n      \"title\": \"纳斯达克100指数年度调整下周一生效：Anthropic、通用汽车等5家公司获纳入\",\n      \"id\": \"/newsflashes/4118780136542217\",\n      \"extra\": {\n        \"date\": 1797670857403\n      }\n    },\n    {\n      \"url\": \"https://www.36kr.com/newsflashes/4118772622856454\",\n      \"title\": \"金饰克价微跌，周生生克价1110元\",\n      \"id\": \"/newsflashes/4118772622856454\",\n      \"extra\": {\n        \"date\": 1797667257403\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:57.021Z",
+      "finishedAt": "2026-12-20T00:00:57.406Z"
+    },
+    {
+      "source": "cankaoxiaoxi",
+      "category": "cankaoxiaoxi",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"cankaoxiaoxi\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"8c90f9ab09c843efb9477c967a5e28b0\",\n      \"title\": \"俄方称北约可一个月内在俄边境屯兵30万\",\n      \"extra\": {\n        \"date\": 1797684151000\n      },\n      \"url\": \"https://ckxxapp.ckxx.net/pages/2026/12/19/8c90f9ab09c843efb9477c967a5e28b0.html\"\n    },\n    {\n      \"id\": \"7d8764ef14174fb3914e70d9dcab1f96\",\n      \"title\": \"特朗普：台湾生产的芯片是“中国制造”\",\n      \"extra\": {\n        \"date\": 1797678728000\n      },\n      \"url\": \"https://ckxxapp.ckxx.net/pages/2026/12/19/7d8764ef14174fb3914e70d9dcab1f96.html\"\n    },\n    {\n      \"id\": \"7ebd8c44b7134b0b8067d25e7\n...[summary 已截断，完整输出共 1299 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:57.337Z",
+          "finishedAt": "2026-12-20T00:00:57.515Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "俄方称北约可一个月内在俄边境屯兵30万",
+        "特朗普：台湾生产的芯片是“中国制造”",
+        "斐济因干旱延长国家灾害状态"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"cankaoxiaoxi\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"8c90f9ab09c843efb9477c967a5e28b0\",\n      \"title\": \"俄方称北约可一个月内在俄边境屯兵30万\",\n      \"extra\": {\n        \"date\": 1797684151000\n      },\n      \"url\": \"https://ckxxapp.ckxx.net/pages/2026/12/19/8c90f9ab09c843efb9477c967a5e28b0.html\"\n    },\n    {\n      \"id\": \"7d8764ef14174fb3914e70d9dcab1f96\",\n      \"title\": \"特朗普：台湾生产的芯片是“中国制造”\",\n      \"extra\": {\n        \"date\": 1797678728000\n      },\n      \"url\": \"https://ckxxapp.ckxx.net/pages/2026/12/19/7d8764ef14174fb3914e70d9dcab1f96.html\"\n    },\n    {\n      \"id\": \"7ebd8c44b7134b0b8067d25e7c711674\",\n      \"title\": \"斐济因干旱延长国家灾害状态\",\n      \"extra\": {\n        \"date\": 1797678720000\n      },\n      \"url\": \"https://ckxxapp.ckxx.net/pages/2026/12/19/7ebd8c44b7134b0b8067d25e7c711674.html\"\n    },\n    {\n      \"id\": \"3152f09b26684819b8074ebd84d17566\",\n      \"title\": \"美保险公司高管枪杀案凶手获重刑\",\n      \"extra\": {\n        \"date\": 1797678707000\n      },\n      \"url\": \"https://ckxxapp.ckxx.net/pages/2026/12/19/3152f09b26684819b8074ebd84d17566.html\"\n    },\n    {\n      \"id\": \"e064d11d054e47dbb7af63dee64fd188\",\n      \"title\": \"外媒：日本关西经济界代表团明起访华\",\n      \"extra\": {\n        \"date\": 1797669773000\n      },\n      \"url\": \"https://ckxxapp.ckxx.net/pages/2026/12/19/e064d11d054e47dbb7af63dee64fd188.html\"\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:57.337Z",
+      "finishedAt": "2026-12-20T00:00:57.515Z"
+    },
+    {
+      "source": "cls",
+      "category": "cls",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"cls\\\": [GET] \\\"https://www.cls.cn/nodeapi/updateTelegraphList?appName=CailianpressWeb&os=web&sv=7.7.5&sign=9c11221af4f6b47b253098a8b9957b8f\\\": 404 Not Found\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:00:57.406Z",
+          "finishedAt": "2026-12-20T00:00:57.555Z"
+        }
+      ],
+      "status": "nonzero",
+      "exitCode": 2,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "{\"error\":\"Fetch failed for \\\"cls\\\": [GET] \\\"https://www.cls.cn/nodeapi/updateTelegraphList?appName=CailianpressWeb&os=web&sv=7.7.5&sign=9c11221af4f6b47b253098a8b9957b8f\\\": 404 Not Found\",\"code\":\"FETCH_ERROR\"}",
+      "stderr": "{\"error\":\"Fetch failed for \\\"cls\\\": [GET] \\\"https://www.cls.cn/nodeapi/updateTelegraphList?appName=CailianpressWeb&os=web&sv=7.7.5&sign=9c11221af4f6b47b253098a8b9957b8f\\\": 404 Not Found\",\"code\":\"FETCH_ERROR\"}\n",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:00:57.406Z",
+      "finishedAt": "2026-12-20T00:00:57.555Z"
+    },
+    {
+      "source": "cls-hot",
+      "category": "cls",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"cls-hot\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": 2566703,\n      \"title\": \"【早报】证监会召开座谈会，吴清发声；合计150亿元！工行、农行拟向中国互联网投资基金出资\",\n      \"url\": \"https://www.cls.cn/detail/2566703\"\n    },\n    {\n      \"id\": 2566715,\n      \"title\": \"三部门联合调查组发布“尊界V800事件”调查结果\",\n      \"url\": \"https://www.cls.cn/detail/2566715\"\n    },\n    {\n      \"id\": 2566852,\n      \"title\": \"特朗普：美中关系有史以来最好\",\n      \"url\": \"https://www.cls.cn/detail/2566852\"\n    },\n    {\n      \"id\": 2566849,\n      \"title\": \"消费电子的漫长冬天\",\n      \"url\": \"https://www.cls.cn/detail/2566849\"\n    },\n    {\n      \"id\": 2566695,\n      \"title\": \"美股收盘：三\n...[summary 已截断，完整输出共 695 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:57.556Z",
+          "finishedAt": "2026-12-20T00:00:57.662Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "【早报】证监会召开座谈会，吴清发声；合计150亿元！工行、农行拟向中国互联网投资基金出资",
+        "三部门联合调查组发布“尊界V800事件”调查结果",
+        "特朗普：美中关系有史以来最好"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"cls-hot\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": 2566703,\n      \"title\": \"【早报】证监会召开座谈会，吴清发声；合计150亿元！工行、农行拟向中国互联网投资基金出资\",\n      \"url\": \"https://www.cls.cn/detail/2566703\"\n    },\n    {\n      \"id\": 2566715,\n      \"title\": \"三部门联合调查组发布“尊界V800事件”调查结果\",\n      \"url\": \"https://www.cls.cn/detail/2566715\"\n    },\n    {\n      \"id\": 2566852,\n      \"title\": \"特朗普：美中关系有史以来最好\",\n      \"url\": \"https://www.cls.cn/detail/2566852\"\n    },\n    {\n      \"id\": 2566849,\n      \"title\": \"消费电子的漫长冬天\",\n      \"url\": \"https://www.cls.cn/detail/2566849\"\n    },\n    {\n      \"id\": 2566695,\n      \"title\": \"美股收盘：三大指数均涨超1% Anthropic劲升近13%市值首破2万亿\",\n      \"url\": \"https://www.cls.cn/detail/2566695\"\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:57.556Z",
+      "finishedAt": "2026-12-20T00:00:57.662Z"
+    },
+    {
+      "source": "bilibili",
+      "category": "bilibili",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"bilibili\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"再看亿遍你的B站年度报告\",\n      \"title\": \"再看亿遍你的B站年度报告\",\n      \"url\": \"https://search.bilibili.com/all?keyword=%E5%86%8D%E7%9C%8B%E4%BA%BF%E9%81%8D%E4%BD%A0%E7%9A%84B%E7%AB%99%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A\",\n      \"extra\": {\n        \"icon\": \"http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png\"\n      }\n    },\n    {\n      \"id\": \"大炒面制造者达成五年全勤\",\n      \"title\": \"大炒面制造者达成五年全勤\",\n      \"url\": \"https://search.bilibili.com/all?keyword=%E5%A4%A7%E7%82%92%E9%9D%A2%E5%88%B6%E9%80%A0%E8%80%85\n...[summary 已截断，完整输出共 1680 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:57.022Z",
+          "finishedAt": "2026-12-20T00:00:57.677Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "再看亿遍你的B站年度报告",
+        "大炒面制造者达成五年全勤",
+        "m0NESY入驻B站"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"bilibili\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"再看亿遍你的B站年度报告\",\n      \"title\": \"再看亿遍你的B站年度报告\",\n      \"url\": \"https://search.bilibili.com/all?keyword=%E5%86%8D%E7%9C%8B%E4%BA%BF%E9%81%8D%E4%BD%A0%E7%9A%84B%E7%AB%99%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A\",\n      \"extra\": {\n        \"icon\": \"http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png\"\n      }\n    },\n    {\n      \"id\": \"大炒面制造者达成五年全勤\",\n      \"title\": \"大炒面制造者达成五年全勤\",\n      \"url\": \"https://search.bilibili.com/all?keyword=%E5%A4%A7%E7%82%92%E9%9D%A2%E5%88%B6%E9%80%A0%E8%80%85%E8%BE%BE%E6%88%90%E4%BA%94%E5%B9%B4%E5%85%A8%E5%8B%A4\",\n      \"extra\": {\n        \"icon\": \"http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png\"\n      }\n    },\n    {\n      \"id\": \"m0NESY入驻B站\",\n      \"title\": \"m0NESY入驻B站\",\n      \"url\": \"https://search.bilibili.com/all?keyword=m0NESY%E5%85%A5%E9%A9%BBB%E7%AB%99\",\n      \"extra\": {\n        \"icon\": \"http://i0.hdslb.com/bfs/activity-plat/static/20240304/fbb6ffcfd09815bd66290b6b7bde1196/0ZVm0aB2HV.png\"\n      }\n    },\n    {\n      \"id\": \"珠海航展国产武器有多先进\",\n      \"title\": \"珠海航展国产武器有多先进\",\n      \"url\": \"https://search.bilibili.com/all?keyword=%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E5%9B%BD%E4%BA%A7%E6%AD%A6%E5%99%A8%E6%9C%89%E5%A4%9A%E5%85%88%E8%BF%9B\",\n      \"extra\": {\n        \"icon\": \"\"\n      }\n    },\n    {\n      \"id\": \"凡人边界之战藏了什么细节\",\n      \"title\": \"凡人边界之战藏了什么细节\",\n      \"url\": \"https://search.bilibili.com/all?keyword=%E5%87%A1%E4%BA%BA%E8%BE%B9%E7%95%8C%E4%B9%8B%E6%88%98%E8%97%8F%E4%BA%86%E4%BB%80%E4%B9%88%E7%BB%86%E8%8A%82\",\n      \"extra\": {\n        \"icon\": \"\"\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:57.022Z",
+      "finishedAt": "2026-12-20T00:00:57.677Z"
+    },
+    {
+      "source": "cls-depth",
+      "category": "cls",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"cls-depth\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": 2566897,\n      \"title\": \"【早报】Anthropic将限制下一代Opus模型参与大模型预训练研究\",\n      \"pubDate\": 1797721200000,\n      \"url\": \"https://www.cls.cn/detail/2566897\"\n    },\n    {\n      \"id\": 2566887,\n      \"title\": \"“反AI”在美国高校中渐成时髦 领英联合创始人直言大错特错\",\n      \"pubDate\": 1797717853000,\n      \"url\": \"https://www.cls.cn/detail/2566887\"\n    },\n    {\n      \"id\": 2566878,\n      \"title\": \"蓝箭航天旗下蓝塔光传增资至2.42亿元  IDG、红杉等18家机构进场\",\n      \"pubDate\": 1797696670000,\n      \"url\": \"https://www.cls.cn/detail/2566878\"\n    },\n    {\n      \"id\": 2566874,\n      \"title\": \"光伏\n...[summary 已截断，完整输出共 870 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:57.516Z",
+          "finishedAt": "2026-12-20T00:00:57.693Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "【早报】Anthropic将限制下一代Opus模型参与大模型预训练研究",
+        "“反AI”在美国高校中渐成时髦 领英联合创始人直言大错特错",
+        "蓝箭航天旗下蓝塔光传增资至2.42亿元  IDG、红杉等18家机构进场"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"cls-depth\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": 2566897,\n      \"title\": \"【早报】Anthropic将限制下一代Opus模型参与大模型预训练研究\",\n      \"pubDate\": 1797721200000,\n      \"url\": \"https://www.cls.cn/detail/2566897\"\n    },\n    {\n      \"id\": 2566887,\n      \"title\": \"“反AI”在美国高校中渐成时髦 领英联合创始人直言大错特错\",\n      \"pubDate\": 1797717853000,\n      \"url\": \"https://www.cls.cn/detail/2566887\"\n    },\n    {\n      \"id\": 2566878,\n      \"title\": \"蓝箭航天旗下蓝塔光传增资至2.42亿元  IDG、红杉等18家机构进场\",\n      \"pubDate\": 1797696670000,\n      \"url\": \"https://www.cls.cn/detail/2566878\"\n    },\n    {\n      \"id\": 2566874,\n      \"title\": \"光伏组件“退役潮”来了\",\n      \"pubDate\": 1797689486000,\n      \"url\": \"https://www.cls.cn/detail/2566874\"\n    },\n    {\n      \"id\": 2566846,\n      \"title\": \"单抗国采正式规则发布：价格竞争边界收紧，适应症与产能影响采购量\",\n      \"pubDate\": 1797682834000,\n      \"url\": \"https://www.cls.cn/detail/2566846\"\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:57.516Z",
+      "finishedAt": "2026-12-20T00:00:57.693Z"
+    },
+    {
+      "source": "cls-telegraph",
+      "category": "cls",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"cls-telegraph\\\": [GET] \\\"https://www.cls.cn/nodeapi/updateTelegraphList?appName=CailianpressWeb&os=web&sv=7.7.5&sign=9c11221af4f6b47b253098a8b9957b8f\\\": 404 Not Found\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:00:57.662Z",
+          "finishedAt": "2026-12-20T00:00:57.767Z"
+        }
+      ],
+      "status": "nonzero",
+      "exitCode": 2,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "{\"error\":\"Fetch failed for \\\"cls-telegraph\\\": [GET] \\\"https://www.cls.cn/nodeapi/updateTelegraphList?appName=CailianpressWeb&os=web&sv=7.7.5&sign=9c11221af4f6b47b253098a8b9957b8f\\\": 404 Not Found\",\"code\":\"FETCH_ERROR\"}",
+      "stderr": "{\"error\":\"Fetch failed for \\\"cls-telegraph\\\": [GET] \\\"https://www.cls.cn/nodeapi/updateTelegraphList?appName=CailianpressWeb&os=web&sv=7.7.5&sign=9c11221af4f6b47b253098a8b9957b8f\\\": 404 Not Found\",\"code\":\"FETCH_ERROR\"}\n",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:00:57.662Z",
+      "finishedAt": "2026-12-20T00:00:57.767Z"
+    },
+    {
+      "source": "douban",
+      "category": "douban",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"douban\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"37854570\",\n      \"title\": \"以他人之名\",\n      \"url\": \"https://movie.douban.com/subject/37854570\",\n      \"extra\": {\n        \"info\": \"2026 / 西班牙 / 剧情 悬疑 惊悚 犯罪\",\n        \"hover\": \"2026 / 西班牙 / 剧情 悬疑 惊悚 犯罪 / 奥里奥尔·保罗 / 爱德华·费尔南德斯 马里奥·卡萨斯\"\n      }\n    },\n    {\n      \"id\": \"37154591\",\n      \"title\": \"泥面人\",\n      \"url\": \"https://movie.douban.com/subject/37154591\",\n      \"extra\": {\n        \"info\": \"2026 / 美国 / 科幻 惊悚 恐怖 犯罪\",\n        \"hover\": \"2026 / 美国 / 科幻 惊悚 恐怖 犯罪 / 詹姆斯·瓦特金斯 / 汤姆·里斯·哈里斯 娜奥米·阿基\"\n      }\n    },\n    {\n      \"id\": \"37425898\",\n...[summary 已截断，完整输出共 1318 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:57.693Z",
+          "finishedAt": "2026-12-20T00:00:57.920Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "以他人之名",
+        "泥面人",
+        "冷藏"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"douban\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"37854570\",\n      \"title\": \"以他人之名\",\n      \"url\": \"https://movie.douban.com/subject/37854570\",\n      \"extra\": {\n        \"info\": \"2026 / 西班牙 / 剧情 悬疑 惊悚 犯罪\",\n        \"hover\": \"2026 / 西班牙 / 剧情 悬疑 惊悚 犯罪 / 奥里奥尔·保罗 / 爱德华·费尔南德斯 马里奥·卡萨斯\"\n      }\n    },\n    {\n      \"id\": \"37154591\",\n      \"title\": \"泥面人\",\n      \"url\": \"https://movie.douban.com/subject/37154591\",\n      \"extra\": {\n        \"info\": \"2026 / 美国 / 科幻 惊悚 恐怖 犯罪\",\n        \"hover\": \"2026 / 美国 / 科幻 惊悚 恐怖 犯罪 / 詹姆斯·瓦特金斯 / 汤姆·里斯·哈里斯 娜奥米·阿基\"\n      }\n    },\n    {\n      \"id\": \"37425898\",\n      \"title\": \"冷藏\",\n      \"url\": \"https://movie.douban.com/subject/37425898\",\n      \"extra\": {\n        \"info\": \"2026 / 日本 / 恐怖\",\n        \"hover\": \"2026 / 日本 / 恐怖 / 岩崎裕介 / 染谷将太 唐田英里佳\"\n      }\n    },\n    {\n      \"id\": \"37077011\",\n      \"title\": \"温柔以待\",\n      \"url\": \"https://movie.douban.com/subject/37077011\",\n      \"extra\": {\n        \"info\": \"2026 / 英国 美国 / 剧情 喜剧\",\n        \"hover\": \"2026 / 英国 美国 / 剧情 喜剧 / 迈克·李 / 玛丽昂·贝利 保罗·杰森\"\n      }\n    },\n    {\n      \"id\": \"38613270\",\n      \"title\": \"蝙蝠侠：骑士陨落 第二部\",\n      \"url\": \"https://movie.douban.com/subject/38613270\",\n      \"extra\": {\n        \"info\": \"2026 / 美国 / 剧情 动画 惊悚 犯罪 冒险\",\n        \"hover\": \"2026 / 美国 / 剧情 动画 惊悚 犯罪 冒险 / 杰夫·瓦斯特 / 杰克·格里福 迈克尔·曼多\"\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:57.693Z",
+      "finishedAt": "2026-12-20T00:00:57.920Z"
+    },
+    {
+      "source": "coolapk",
+      "category": "coolapk",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"coolapk\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": 73785409,\n      \"title\": \"OriginOS 7 给我的感觉不是功能变多了，而是把截屏、卡包、日历、文件、通知、录音等等这些日常能力串了起来，生活里很多事都能通过小 V 一句话推进。大家感受一下！\",\n      \"url\": \"https://www.coolapk.com/feed/73785409\",\n      \"extra\": {}\n    },\n    {\n      \"id\": 75697019,\n      \"title\": \"严重心理洁癖，每天洗三次澡，不然浑身不自在。\",\n      \"url\": \"https://www.coolapk.com/feed/75697019\",\n      \"extra\": {\n        \"info\": \"383.4万热度 2.3万讨论\"\n      }\n    },\n    {\n      \"id\": 75696574,\n      \"title\": \"懂车帝测试负责人回应尊界V800调查结果：“哎”\",\n      \"url\": \"https://www.coolapk.com/feed/75696574\",\n      \"extra\": {}\n    },\n...[summary 已截断，完整输出共 920 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:57.678Z",
+          "finishedAt": "2026-12-20T00:00:57.962Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "OriginOS 7 给我的感觉不是功能变多了，而是把截屏、卡包、日历、文件、通知、录音等等这些日常能力串了起来，生活里很多事都能通过小 V 一句话推进。大家感受一下！",
+        "严重心理洁癖，每天洗三次澡，不然浑身不自在。",
+        "懂车帝测试负责人回应尊界V800调查结果：“哎”"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"coolapk\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": 73785409,\n      \"title\": \"OriginOS 7 给我的感觉不是功能变多了，而是把截屏、卡包、日历、文件、通知、录音等等这些日常能力串了起来，生活里很多事都能通过小 V 一句话推进。大家感受一下！\",\n      \"url\": \"https://www.coolapk.com/feed/73785409\",\n      \"extra\": {}\n    },\n    {\n      \"id\": 75697019,\n      \"title\": \"严重心理洁癖，每天洗三次澡，不然浑身不自在。\",\n      \"url\": \"https://www.coolapk.com/feed/75697019\",\n      \"extra\": {\n        \"info\": \"383.4万热度 2.3万讨论\"\n      }\n    },\n    {\n      \"id\": 75696574,\n      \"title\": \"懂车帝测试负责人回应尊界V800调查结果：“哎”\",\n      \"url\": \"https://www.coolapk.com/feed/75696574\",\n      \"extra\": {}\n    },\n    {\n      \"id\": 75679982,\n      \"title\": \"6G网络或2029-2030上线，手机行业引来触底猛增\",\n      \"url\": \"https://www.coolapk.com/feed/75679982\",\n      \"extra\": {}\n    },\n    {\n      \"id\": 75686322,\n      \"title\": \"李楠谈华为鸿蒙系统：一个OS而已，我烧个几万美金的Token就能写出来\",\n      \"url\": \"https://www.coolapk.com/feed/75686322\",\n      \"extra\": {}\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:57.678Z",
+      "finishedAt": "2026-12-20T00:00:57.962Z"
+    },
+    {
+      "source": "douyin",
+      "category": "douyin",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"douyin\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"2820059\",\n      \"title\": \"吴宜泽6:5希金斯晋级决赛\",\n      \"url\": \"https://www.douyin.com/hot/2820059\"\n    },\n    {\n      \"id\": \"2817831\",\n      \"title\": \"八国外长发表涉海湾局势联合声明\",\n      \"url\": \"https://www.douyin.com/hot/2817831\"\n    },\n    {\n      \"id\": \"2819656\",\n      \"title\": \"农业强链激发乡村新活力\",\n      \"url\": \"https://www.douyin.com/hot/2819656\"\n    },\n    {\n      \"id\": \"2817922\",\n      \"title\": \"特朗普警告韩国不给钱就撤军\",\n      \"url\": \"https://www.douyin.com/hot/2817922\"\n    },\n    {\n      \"id\": \"2816884\",\n      \"title\": \"2026最值得打卡的机位\",\n      \"url\": \"htt\n...[summary 已截断，完整输出共 645 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:57.767Z",
+          "finishedAt": "2026-12-20T00:00:58.271Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "吴宜泽6:5希金斯晋级决赛",
+        "八国外长发表涉海湾局势联合声明",
+        "农业强链激发乡村新活力"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"douyin\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"2820059\",\n      \"title\": \"吴宜泽6:5希金斯晋级决赛\",\n      \"url\": \"https://www.douyin.com/hot/2820059\"\n    },\n    {\n      \"id\": \"2817831\",\n      \"title\": \"八国外长发表涉海湾局势联合声明\",\n      \"url\": \"https://www.douyin.com/hot/2817831\"\n    },\n    {\n      \"id\": \"2819656\",\n      \"title\": \"农业强链激发乡村新活力\",\n      \"url\": \"https://www.douyin.com/hot/2819656\"\n    },\n    {\n      \"id\": \"2817922\",\n      \"title\": \"特朗普警告韩国不给钱就撤军\",\n      \"url\": \"https://www.douyin.com/hot/2817922\"\n    },\n    {\n      \"id\": \"2816884\",\n      \"title\": \"2026最值得打卡的机位\",\n      \"url\": \"https://www.douyin.com/hot/2816884\"\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:57.767Z",
+      "finishedAt": "2026-12-20T00:00:58.271Z"
+    },
+    {
+      "source": "chongbuluo-hot",
+      "category": "chongbuluo",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"chongbuluo-hot\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25359-1-1.html\",\n      \"url\": \"https://www.chongbuluo.com/thread-25359-1-1.html\",\n      \"title\": \"做个调研，到底大家对 AI 那一块比较感兴趣？\",\n      \"extra\": {\n        \"hover\": \"做个调研，到底大家对 AI 那一块比较感兴趣？\"\n      }\n    },\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25306-1-1.html\",\n      \"url\": \"https://www.chongbuluo.com/thread-25306-1-1.html\",\n      \"title\": \"看看你注册多久了，我5年了\",\n      \"extra\": {\n        \"hover\": \"看看你注册多久了，我5年了\"\n      }\n    },\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-2545\n...[summary 已截断，完整输出共 1262 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:57.388Z",
+          "finishedAt": "2026-12-20T00:00:58.371Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "做个调研，到底大家对 AI 那一块比较感兴趣？",
+        "看看你注册多久了，我5年了",
+        "结婚两年，老公被我发现好几次撩骚，该不该被原谅"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"chongbuluo-hot\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25359-1-1.html\",\n      \"url\": \"https://www.chongbuluo.com/thread-25359-1-1.html\",\n      \"title\": \"做个调研，到底大家对 AI 那一块比较感兴趣？\",\n      \"extra\": {\n        \"hover\": \"做个调研，到底大家对 AI 那一块比较感兴趣？\"\n      }\n    },\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25306-1-1.html\",\n      \"url\": \"https://www.chongbuluo.com/thread-25306-1-1.html\",\n      \"title\": \"看看你注册多久了，我5年了\",\n      \"extra\": {\n        \"hover\": \"看看你注册多久了，我5年了\"\n      }\n    },\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25455-1-1.html\",\n      \"url\": \"https://www.chongbuluo.com/thread-25455-1-1.html\",\n      \"title\": \"结婚两年，老公被我发现好几次撩骚，该不该被原谅\",\n      \"extra\": {\n        \"hover\": \"结婚两年，老公被我发现好几次撩骚，该不该被原谅\"\n      }\n    },\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25361-1-1.html\",\n      \"url\": \"https://www.chongbuluo.com/thread-25361-1-1.html\",\n      \"title\": \"有干净稳定的梯子推荐吗\",\n      \"extra\": {\n        \"hover\": \"有干净稳定的梯子推荐吗\"\n      }\n    },\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25372-1-1.html\",\n      \"url\": \"https://www.chongbuluo.com/thread-25372-1-1.html\",\n      \"title\": \"生活，谈谈大伙工作不顺心的事\",\n      \"extra\": {\n        \"hover\": \"生活，谈谈大伙工作不顺心的事\"\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:57.388Z",
+      "finishedAt": "2026-12-20T00:00:58.371Z"
+    },
+    {
+      "source": "chongbuluo-latest",
+      "category": "chongbuluo",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"chongbuluo-latest\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25583-1-1.html\",\n      \"title\": \"片刻私语-支持端对端加密php高性能聊天室\",\n      \"url\": \"https://www.chongbuluo.com/thread-25583-1-1.html\",\n      \"pubDate\": 1797671381000,\n      \"extra\": {\n        \"hover\": \"https://www.pausa.cn/\\r\\n# 片刻私语 · Moments Whisper\\r\\n\\r\\n一个现代蓝白风格的聊天室系统。登录后可开房聊天，支持邮箱账号、找回密码、可选端到端加密、表情与手绘涂鸦、定时过期、房主管理、全球时区与多语言，以及完整的全站后台。\\r\\n\\r\\n## 功能\\r\\n\\r\\n### 账号\\r\\n- **账号使用** ...\"\n      }\n    },\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25582-1-1.html\",\n      \"title\": \"想拓宽视野的，可以看\n...[summary 已截断，完整输出共 1997 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:57.393Z",
+          "finishedAt": "2026-12-20T00:00:58.432Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "片刻私语-支持端对端加密php高性能聊天室",
+        "想拓宽视野的，可以看看这本书",
+        "懒得折腾美区卡了，给两年老号找 ChatGPT 代充顺便扒了一遍黑卡和 Session 的坑"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"chongbuluo-latest\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25583-1-1.html\",\n      \"title\": \"片刻私语-支持端对端加密php高性能聊天室\",\n      \"url\": \"https://www.chongbuluo.com/thread-25583-1-1.html\",\n      \"pubDate\": 1797671381000,\n      \"extra\": {\n        \"hover\": \"https://www.pausa.cn/\\r\\n# 片刻私语 · Moments Whisper\\r\\n\\r\\n一个现代蓝白风格的聊天室系统。登录后可开房聊天，支持邮箱账号、找回密码、可选端到端加密、表情与手绘涂鸦、定时过期、房主管理、全球时区与多语言，以及完整的全站后台。\\r\\n\\r\\n## 功能\\r\\n\\r\\n### 账号\\r\\n- **账号使用** ...\"\n      }\n    },\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25582-1-1.html\",\n      \"title\": \"想拓宽视野的，可以看看这本书\",\n      \"url\": \"https://www.chongbuluo.com/thread-25582-1-1.html\",\n      \"pubDate\": 1797660591000,\n      \"extra\": {\n        \"hover\": \"最近看这个，内容涉及范围非常广，文章也不长，感觉就是有人精确校对，筛选过的优质文章合集。我用夸克网盘给你分享了「《自然杂志》百年科学经典论文合集」\\r\\n链接：https://pan.quark.cn/s/7a6c74433e4d ...\"\n      }\n    },\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25581-1-1.html\",\n      \"title\": \"懒得折腾美区卡了，给两年老号找 ChatGPT 代充顺便扒了一遍黑卡和 Session 的坑\",\n      \"url\": \"https://www.chongbuluo.com/thread-25581-1-1.html\",\n      \"pubDate\": 1797650250000,\n      \"extra\": {\n        \"hover\": \"折腾了两天美区 Apple ID 和礼品卡，教程看到一半直接关掉了——手头没海外卡，虚拟卡风控又严，懒得折腾了。想着我这号用了快两年，一堆工作资料和微调过的 Prompt 都在里面，兜一圈还是决定找代充省事。\\r\\n\\r\\n结果打开某宝和几个网站一看，彻底犯了难。家家都写着“正规渠 ...\"\n      }\n    },\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25580-1-1.html\",\n      \"title\": \"求个小孩名字\",\n      \"url\": \"https://www.chongbuluo.com/thread-25580-1-1.html\",\n      \"pubDate\": 1797646855000,\n      \"extra\": {\n        \"hover\": \"小孩明年5月生,求个名字,爸爸姓卢 妈妈姓侯,求个三个字且好写的\"\n      }\n    },\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25579-1-1.html\",\n      \"title\": \"手机之间直接传文件，不经过网站服务器：做了一个 WebRTC 直传工具\",\n      \"url\": \"https://www.chongbuluo.com/thread-25579-1-1.html\",\n      \"pubDate\": 1797642905000,\n      \"extra\": {\n        \"hover\": \"# 手机之间直接传文件，不经过网站服务器：做了一个 WebRTC 直传工具\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n最近做了一个手机直传的小工具，主要解决一个很常见的场景：\\r\\n\\r\\n&gt; 一部手机上有文件，想传到另一部手机，但不想先上传到网盘，也不想安装专门的传 ...\"\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:57.393Z",
+      "finishedAt": "2026-12-20T00:00:58.432Z"
+    },
+    {
+      "source": "chongbuluo",
+      "category": "chongbuluo",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"chongbuluo\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25359-1-1.html\",\n      \"url\": \"https://www.chongbuluo.com/thread-25359-1-1.html\",\n      \"title\": \"做个调研，到底大家对 AI 那一块比较感兴趣？\",\n      \"extra\": {\n        \"hover\": \"做个调研，到底大家对 AI 那一块比较感兴趣？\"\n      }\n    },\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25306-1-1.html\",\n      \"url\": \"https://www.chongbuluo.com/thread-25306-1-1.html\",\n      \"title\": \"看看你注册多久了，我5年了\",\n      \"extra\": {\n        \"hover\": \"看看你注册多久了，我5年了\"\n      }\n    },\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25455-1-\n...[summary 已截断，完整输出共 1258 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:57.363Z",
+          "finishedAt": "2026-12-20T00:00:58.453Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "做个调研，到底大家对 AI 那一块比较感兴趣？",
+        "看看你注册多久了，我5年了",
+        "结婚两年，老公被我发现好几次撩骚，该不该被原谅"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"chongbuluo\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25359-1-1.html\",\n      \"url\": \"https://www.chongbuluo.com/thread-25359-1-1.html\",\n      \"title\": \"做个调研，到底大家对 AI 那一块比较感兴趣？\",\n      \"extra\": {\n        \"hover\": \"做个调研，到底大家对 AI 那一块比较感兴趣？\"\n      }\n    },\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25306-1-1.html\",\n      \"url\": \"https://www.chongbuluo.com/thread-25306-1-1.html\",\n      \"title\": \"看看你注册多久了，我5年了\",\n      \"extra\": {\n        \"hover\": \"看看你注册多久了，我5年了\"\n      }\n    },\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25455-1-1.html\",\n      \"url\": \"https://www.chongbuluo.com/thread-25455-1-1.html\",\n      \"title\": \"结婚两年，老公被我发现好几次撩骚，该不该被原谅\",\n      \"extra\": {\n        \"hover\": \"结婚两年，老公被我发现好几次撩骚，该不该被原谅\"\n      }\n    },\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25361-1-1.html\",\n      \"url\": \"https://www.chongbuluo.com/thread-25361-1-1.html\",\n      \"title\": \"有干净稳定的梯子推荐吗\",\n      \"extra\": {\n        \"hover\": \"有干净稳定的梯子推荐吗\"\n      }\n    },\n    {\n      \"id\": \"https://www.chongbuluo.com/thread-25372-1-1.html\",\n      \"url\": \"https://www.chongbuluo.com/thread-25372-1-1.html\",\n      \"title\": \"生活，谈谈大伙工作不顺心的事\",\n      \"extra\": {\n        \"hover\": \"生活，谈谈大伙工作不顺心的事\"\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:57.363Z",
+      "finishedAt": "2026-12-20T00:00:58.453Z"
+    },
+    {
+      "source": "gelonghui",
+      "category": "gelonghui",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"gelonghui\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"url\": \"https://www.gelonghui.com/news/5381586\",\n      \"title\": \" 智能之上：知乎2026电Club新知技术大会聚焦AI与未来出行\",\n      \"id\": \"/news/5381586\",\n      \"extra\": {\n        \"date\": 1797686280000,\n        \"info\": \"公司信息\"\n      }\n    },\n    {\n      \"url\": \"https://www.gelonghui.com/news/5381585\",\n      \"title\": \"华泰证券：AI注入新需求后，商业航天、量子、端侧等方向值得关注\",\n      \"id\": \"/news/5381585\",\n      \"extra\": {\n        \"date\": 1797652920000,\n        \"info\": \"研报摘要\"\n      }\n    },\n    {\n      \"url\": \"https://www.gelonghui.com/news/5381591\",\n      \"title\": \"国邦医药(605507)：氟苯尼\n...[summary 已截断，完整输出共 1194 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:58.432Z",
+          "finishedAt": "2026-12-20T00:00:58.662Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        " 智能之上：知乎2026电Club新知技术大会聚焦AI与未来出行",
+        "华泰证券：AI注入新需求后，商业航天、量子、端侧等方向值得关注",
+        "国邦医药(605507)：氟苯尼考价格向上 动保原料药带动公司盈利修复"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"gelonghui\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"url\": \"https://www.gelonghui.com/news/5381586\",\n      \"title\": \" 智能之上：知乎2026电Club新知技术大会聚焦AI与未来出行\",\n      \"id\": \"/news/5381586\",\n      \"extra\": {\n        \"date\": 1797686280000,\n        \"info\": \"公司信息\"\n      }\n    },\n    {\n      \"url\": \"https://www.gelonghui.com/news/5381585\",\n      \"title\": \"华泰证券：AI注入新需求后，商业航天、量子、端侧等方向值得关注\",\n      \"id\": \"/news/5381585\",\n      \"extra\": {\n        \"date\": 1797652920000,\n        \"info\": \"研报摘要\"\n      }\n    },\n    {\n      \"url\": \"https://www.gelonghui.com/news/5381591\",\n      \"title\": \"国邦医药(605507)：氟苯尼考价格向上 动保原料药带动公司盈利修复\",\n      \"id\": \"/news/5381591\",\n      \"extra\": {\n        \"date\": 1797609600000,\n        \"info\": \"研报摘要\"\n      }\n    },\n    {\n      \"url\": \"https://www.gelonghui.com/news/5381590\",\n      \"title\": \"非晶带材行业深度报告：高磁导+低损耗 先进软磁渗透空间广\",\n      \"id\": \"/news/5381590\",\n      \"extra\": {\n        \"date\": 1797609600000,\n        \"info\": \"研报摘要\"\n      }\n    },\n    {\n      \"url\": \"https://www.gelonghui.com/news/5381589\",\n      \"title\": \"中科闻歌(1956.HK)：AI4S取得积极进展 关注后续商业化兑现\",\n      \"id\": \"/news/5381589\",\n      \"extra\": {\n        \"date\": 1797609600000,\n        \"info\": \"研报摘要\"\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:58.432Z",
+      "finishedAt": "2026-12-20T00:00:58.662Z"
+    },
+    {
+      "source": "ghxi",
+      "category": "ghxi",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"ghxi\",\n  \"count\": 0,\n  \"items\": []\n}\n",
+          "startedAt": "2026-12-20T00:00:58.453Z",
+          "finishedAt": "2026-12-20T00:00:58.719Z"
+        }
+      ],
+      "status": "empty",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"ghxi\",\n  \"count\": 0,\n  \"items\": []\n}\n",
+      "startedAt": "2026-12-20T00:00:58.453Z",
+      "finishedAt": "2026-12-20T00:00:58.719Z"
+    },
+    {
+      "source": "freebuf",
+      "category": "freebuf",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"freebuf\",\n  \"count\": 0,\n  \"items\": []\n}\n",
+          "startedAt": "2026-12-20T00:00:58.372Z",
+          "finishedAt": "2026-12-20T00:00:59.113Z"
+        }
+      ],
+      "status": "empty",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"freebuf\",\n  \"count\": 0,\n  \"items\": []\n}\n",
+      "startedAt": "2026-12-20T00:00:58.372Z",
+      "finishedAt": "2026-12-20T00:00:59.113Z"
+    },
+    {
+      "source": "github",
+      "category": "github",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"github\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"url\": \"https://github.com/google/GNM\",\n      \"title\": \"google /      GNM\",\n      \"id\": \"/google/GNM\",\n      \"extra\": {\n        \"info\": \"✰ 2,921\",\n        \"hover\": \"An open ecosystem of parametric human models and perception stacks, starting with GNM Head.\"\n      }\n    },\n    {\n      \"url\": \"https://github.com/Leonxlnx/cinetic\",\n      \"title\": \"Leonxlnx /      cinetic\",\n      \"id\": \"/Leonxlnx/cinetic\",\n      \"extra\": {\n        \"info\": \"✰ 5,283\",\n        \"hover\": \"Cinematic launch films and motion design from code, directed by your \n...[summary 已截断，完整输出共 1841 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:58.663Z",
+          "finishedAt": "2026-12-20T00:00:59.237Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "google /      GNM",
+        "Leonxlnx /      cinetic",
+        "sickn33 /      agentic-awesome-skills"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"github\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"url\": \"https://github.com/google/GNM\",\n      \"title\": \"google /      GNM\",\n      \"id\": \"/google/GNM\",\n      \"extra\": {\n        \"info\": \"✰ 2,921\",\n        \"hover\": \"An open ecosystem of parametric human models and perception stacks, starting with GNM Head.\"\n      }\n    },\n    {\n      \"url\": \"https://github.com/Leonxlnx/cinetic\",\n      \"title\": \"Leonxlnx /      cinetic\",\n      \"id\": \"/Leonxlnx/cinetic\",\n      \"extra\": {\n        \"info\": \"✰ 5,283\",\n        \"hover\": \"Cinematic launch films and motion design from code, directed by your coding agent.\"\n      }\n    },\n    {\n      \"url\": \"https://github.com/sickn33/agentic-awesome-skills\",\n      \"title\": \"sickn33 /      agentic-awesome-skills\",\n      \"id\": \"/sickn33/agentic-awesome-skills\",\n      \"extra\": {\n        \"info\": \"✰ 52,139\",\n        \"hover\": \"3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.\"\n      }\n    },\n    {\n      \"url\": \"https://github.com/HiveForensics-AI/knolo-core\",\n      \"title\": \"HiveForensics-AI /      knolo-core\",\n      \"id\": \"/HiveForensics-AI/knolo-core\",\n      \"extra\": {\n        \"info\": \"✰ 446\",\n        \"hover\": \"The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.\"\n      }\n    },\n    {\n      \"url\": \"https://github.com/mattpocock/skills\",\n      \"title\": \"mattpocock /      skills\",\n      \"id\": \"/mattpocock/skills\",\n      \"extra\": {\n        \"info\": \"✰ 353,049\",\n        \"hover\": \"Skills for Real Engineers. Straight from my .agents directory.\"\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:58.663Z",
+      "finishedAt": "2026-12-20T00:00:59.237Z"
+    },
+    {
+      "source": "github-trending-today",
+      "category": "github",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"github-trending-today\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"url\": \"https://github.com/google/GNM\",\n      \"title\": \"google /      GNM\",\n      \"id\": \"/google/GNM\",\n      \"extra\": {\n        \"info\": \"✰ 2,921\",\n        \"hover\": \"An open ecosystem of parametric human models and perception stacks, starting with GNM Head.\"\n      }\n    },\n    {\n      \"url\": \"https://github.com/Leonxlnx/cinetic\",\n      \"title\": \"Leonxlnx /      cinetic\",\n      \"id\": \"/Leonxlnx/cinetic\",\n      \"extra\": {\n        \"info\": \"✰ 5,283\",\n        \"hover\": \"Cinematic launch films and motion design from code, di\n...[summary 已截断，完整输出共 1856 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:58.719Z",
+          "finishedAt": "2026-12-20T00:00:59.264Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "google /      GNM",
+        "Leonxlnx /      cinetic",
+        "sickn33 /      agentic-awesome-skills"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"github-trending-today\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"url\": \"https://github.com/google/GNM\",\n      \"title\": \"google /      GNM\",\n      \"id\": \"/google/GNM\",\n      \"extra\": {\n        \"info\": \"✰ 2,921\",\n        \"hover\": \"An open ecosystem of parametric human models and perception stacks, starting with GNM Head.\"\n      }\n    },\n    {\n      \"url\": \"https://github.com/Leonxlnx/cinetic\",\n      \"title\": \"Leonxlnx /      cinetic\",\n      \"id\": \"/Leonxlnx/cinetic\",\n      \"extra\": {\n        \"info\": \"✰ 5,283\",\n        \"hover\": \"Cinematic launch films and motion design from code, directed by your coding agent.\"\n      }\n    },\n    {\n      \"url\": \"https://github.com/sickn33/agentic-awesome-skills\",\n      \"title\": \"sickn33 /      agentic-awesome-skills\",\n      \"id\": \"/sickn33/agentic-awesome-skills\",\n      \"extra\": {\n        \"info\": \"✰ 52,139\",\n        \"hover\": \"3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.\"\n      }\n    },\n    {\n      \"url\": \"https://github.com/HiveForensics-AI/knolo-core\",\n      \"title\": \"HiveForensics-AI /      knolo-core\",\n      \"id\": \"/HiveForensics-AI/knolo-core\",\n      \"extra\": {\n        \"info\": \"✰ 446\",\n        \"hover\": \"The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.\"\n      }\n    },\n    {\n      \"url\": \"https://github.com/mattpocock/skills\",\n      \"title\": \"mattpocock /      skills\",\n      \"id\": \"/mattpocock/skills\",\n      \"extra\": {\n        \"info\": \"✰ 353,049\",\n        \"hover\": \"Skills for Real Engineers. Straight from my .agents directory.\"\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:58.719Z",
+      "finishedAt": "2026-12-20T00:00:59.264Z"
+    },
+    {
+      "source": "ifeng",
+      "category": "ifeng",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"ifeng\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"https://news.ifeng.com/c/8yzGC2GJku0\",\n      \"url\": \"https://news.ifeng.com/c/8yzGC2GJku0\",\n      \"title\": \"日媒披露：日本防卫省盯上了硫磺岛\",\n      \"extra\": {\n        \"date\": \"2026-12-19 15:56:22\"\n      }\n    },\n    {\n      \"id\": \"https://original.ifeng.com/c/8yzQ2YFG6Hh\",\n      \"url\": \"https://original.ifeng.com/c/8yzQ2YFG6Hh\",\n      \"title\": \"“日本新版安保三文件中，2个表述似乎在回归战前”\",\n      \"extra\": {}\n    },\n    {\n      \"id\": \"https://news.ifeng.com/c/8yz7uKPmleg\",\n      \"url\": \"https://news.ifeng.com/c/8yz7uKPmleg\",\n      \"title\": \"特朗普警告韩国：如不消除对美贸易顺差，美\n...[summary 已截断，完整输出共 983 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:59.265Z",
+          "finishedAt": "2026-12-20T00:00:59.401Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "日媒披露：日本防卫省盯上了硫磺岛",
+        "“日本新版安保三文件中，2个表述似乎在回归战前”",
+        "特朗普警告韩国：如不消除对美贸易顺差，美国就撤军"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"ifeng\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"https://news.ifeng.com/c/8yzGC2GJku0\",\n      \"url\": \"https://news.ifeng.com/c/8yzGC2GJku0\",\n      \"title\": \"日媒披露：日本防卫省盯上了硫磺岛\",\n      \"extra\": {\n        \"date\": \"2026-12-19 15:56:22\"\n      }\n    },\n    {\n      \"id\": \"https://original.ifeng.com/c/8yzQ2YFG6Hh\",\n      \"url\": \"https://original.ifeng.com/c/8yzQ2YFG6Hh\",\n      \"title\": \"“日本新版安保三文件中，2个表述似乎在回归战前”\",\n      \"extra\": {}\n    },\n    {\n      \"id\": \"https://news.ifeng.com/c/8yz7uKPmleg\",\n      \"url\": \"https://news.ifeng.com/c/8yz7uKPmleg\",\n      \"title\": \"特朗普警告韩国：如不消除对美贸易顺差，美国就撤军\",\n      \"extra\": {}\n    },\n    {\n      \"id\": \"https://news.ifeng.com/c/8yzDEfNRHdF\",\n      \"url\": \"https://news.ifeng.com/c/8yzDEfNRHdF\",\n      \"title\": \"换总统之际，军工厂爆炸了\",\n      \"extra\": {}\n    },\n    {\n      \"id\": \"https://news.ifeng.com/c/8yzPzENXEPE\",\n      \"url\": \"https://news.ifeng.com/c/8yzPzENXEPE\",\n      \"title\": \"泽连斯基感谢高市早苗追加35亿援助，日本网友怒了\",\n      \"extra\": {}\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:59.265Z",
+      "finishedAt": "2026-12-20T00:00:59.401Z"
+    },
+    {
+      "source": "hupu",
+      "category": "hupu",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"hupu\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"/644754437.html\",\n      \"title\": \"完了！这下怎么办！求助!\",\n      \"url\": \"https://bbs.hupu.com/644754437.html\",\n      \"mobileUrl\": \"https://bbs.hupu.com/644754437.html\"\n    },\n    {\n      \"id\": \"/644757987.html\",\n      \"title\": \"话说同为奥运冠军的江旻憓也算是女神级别，为什么霍家最终没能看上\",\n      \"url\": \"https://bbs.hupu.com/644757987.html\",\n      \"mobileUrl\": \"https://bbs.hupu.com/644757987.html\"\n    },\n    {\n      \"id\": \"/644734228.html\",\n      \"title\": \"为啥这两年拒绝服兵役的通报多了不少？\",\n      \"url\": \"https://bbs.hupu.com/644734228.html\",\n      \"mobileUrl\": \"https://bbs.hupu.c\n...[summary 已截断，完整输出共 1007 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:59.238Z",
+          "finishedAt": "2026-12-20T00:00:59.459Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "完了！这下怎么办！求助!",
+        "话说同为奥运冠军的江旻憓也算是女神级别，为什么霍家最终没能看上",
+        "为啥这两年拒绝服兵役的通报多了不少？"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"hupu\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"/644754437.html\",\n      \"title\": \"完了！这下怎么办！求助!\",\n      \"url\": \"https://bbs.hupu.com/644754437.html\",\n      \"mobileUrl\": \"https://bbs.hupu.com/644754437.html\"\n    },\n    {\n      \"id\": \"/644757987.html\",\n      \"title\": \"话说同为奥运冠军的江旻憓也算是女神级别，为什么霍家最终没能看上\",\n      \"url\": \"https://bbs.hupu.com/644757987.html\",\n      \"mobileUrl\": \"https://bbs.hupu.com/644757987.html\"\n    },\n    {\n      \"id\": \"/644734228.html\",\n      \"title\": \"为啥这两年拒绝服兵役的通报多了不少？\",\n      \"url\": \"https://bbs.hupu.com/644734228.html\",\n      \"mobileUrl\": \"https://bbs.hupu.com/644734228.html\"\n    },\n    {\n      \"id\": \"/644755452.html\",\n      \"title\": \"这个姓荣的天生的坏种啊！\",\n      \"url\": \"https://bbs.hupu.com/644755452.html\",\n      \"mobileUrl\": \"https://bbs.hupu.com/644755452.html\"\n    },\n    {\n      \"id\": \"/644745215.html\",\n      \"title\": \"美媒发问：选出21世纪最强的三个状元秀？\",\n      \"url\": \"https://bbs.hupu.com/644745215.html\",\n      \"mobileUrl\": \"https://bbs.hupu.com/644745215.html\"\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:59.238Z",
+      "finishedAt": "2026-12-20T00:00:59.459Z"
+    },
+    {
+      "source": "ithome",
+      "category": "ithome",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"ithome\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"url\": \"https://www.ithome.com/1/044/649.htm\",\n      \"title\": \"OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文件、猜出手机解锁密码\",\n      \"id\": \"https://www.ithome.com/1/044/649.htm\",\n      \"pubDate\": 1797724119000\n    },\n    {\n      \"url\": \"https://www.ithome.com/1/044/648.htm\",\n      \"title\": \"微软 IIS 漏洞惹祸：美国司法部确认警报系统遭黑客入侵、国务院关停多套系统火速打补丁\",\n      \"id\": \"https://www.ithome.com/1/044/648.htm\",\n      \"pubDate\": 1797723510000\n    },\n    {\n      \"url\": \"https://www.ithome.com/1/044/647.htm\",\n      \"title\": \"卡普空希望加快《鬼武者》系列新作推出节奏，玩家不用再等 20 年\",\n    \n...[summary 已截断，完整输出共 1136 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:59.459Z",
+          "finishedAt": "2026-12-20T00:00:59.577Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文件、猜出手机解锁密码",
+        "微软 IIS 漏洞惹祸：美国司法部确认警报系统遭黑客入侵、国务院关停多套系统火速打补丁",
+        "卡普空希望加快《鬼武者》系列新作推出节奏，玩家不用再等 20 年"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"ithome\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"url\": \"https://www.ithome.com/1/044/649.htm\",\n      \"title\": \"OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文件、猜出手机解锁密码\",\n      \"id\": \"https://www.ithome.com/1/044/649.htm\",\n      \"pubDate\": 1797724119000\n    },\n    {\n      \"url\": \"https://www.ithome.com/1/044/648.htm\",\n      \"title\": \"微软 IIS 漏洞惹祸：美国司法部确认警报系统遭黑客入侵、国务院关停多套系统火速打补丁\",\n      \"id\": \"https://www.ithome.com/1/044/648.htm\",\n      \"pubDate\": 1797723510000\n    },\n    {\n      \"url\": \"https://www.ithome.com/1/044/647.htm\",\n      \"title\": \"卡普空希望加快《鬼武者》系列新作推出节奏，玩家不用再等 20 年\",\n      \"id\": \"https://www.ithome.com/1/044/647.htm\",\n      \"pubDate\": 1797723364000\n    },\n    {\n      \"url\": \"https://www.ithome.com/1/044/646.htm\",\n      \"title\": \"美国《新闻周刊》起诉 OpenAI 擅用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元\",\n      \"id\": \"https://www.ithome.com/1/044/646.htm\",\n      \"pubDate\": 1797723011000\n    },\n    {\n      \"url\": \"https://www.ithome.com/1/044/645.htm\",\n      \"title\": \"Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”\",\n      \"id\": \"https://www.ithome.com/1/044/645.htm\",\n      \"pubDate\": 1797722905000\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:59.459Z",
+      "finishedAt": "2026-12-20T00:00:59.577Z"
+    },
+    {
+      "source": "jin10",
+      "category": "jin10",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"jin10\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"20261220075511214800\",\n      \"title\": \"俄称打击乌多地目标 乌称打击俄炼油厂\",\n      \"pubDate\": 1797724511000,\n      \"url\": \"https://flash.jin10.com/detail/20261220075511214800\",\n      \"extra\": {\n        \"hover\": \"金十数据12月20日讯，俄罗斯国防部19日通报称，过去一天，俄军在148个区域打击乌军使用的交通和能源基础设施、无人机储存点、军用机场以及乌军和外国雇佣兵临时部署点。俄防空部队还击落了582架乌固定翼无人机。乌克兰武装部队总参谋部19日通报称，过去一天前线地区发生115次战斗，乌军在多个方向击退俄军进攻。此外，乌军于18日晚至19日凌晨打击了俄罗斯克拉斯诺达尔边疆区的一座炼油厂和俄军一处无人机基地。\",\n        \"info\": false\n      }\n    },\n    {\n      \"id\": \"20261220075451190800\",\n      \"title\": \"以军袭击加沙一难民营 15岁女孩凌晨被炸死\",\n      \"pubDat\n...[summary 已截断，完整输出共 2078 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:59.577Z",
+          "finishedAt": "2026-12-20T00:00:59.729Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "俄称打击乌多地目标 乌称打击俄炼油厂",
+        "以军袭击加沙一难民营 15岁女孩凌晨被炸死",
+        "古巴国家主席：美国没有正当理由能对古发动军事攻击"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"jin10\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"20261220075511214800\",\n      \"title\": \"俄称打击乌多地目标 乌称打击俄炼油厂\",\n      \"pubDate\": 1797724511000,\n      \"url\": \"https://flash.jin10.com/detail/20261220075511214800\",\n      \"extra\": {\n        \"hover\": \"金十数据12月20日讯，俄罗斯国防部19日通报称，过去一天，俄军在148个区域打击乌军使用的交通和能源基础设施、无人机储存点、军用机场以及乌军和外国雇佣兵临时部署点。俄防空部队还击落了582架乌固定翼无人机。乌克兰武装部队总参谋部19日通报称，过去一天前线地区发生115次战斗，乌军在多个方向击退俄军进攻。此外，乌军于18日晚至19日凌晨打击了俄罗斯克拉斯诺达尔边疆区的一座炼油厂和俄军一处无人机基地。\",\n        \"info\": false\n      }\n    },\n    {\n      \"id\": \"20261220075451190800\",\n      \"title\": \"以军袭击加沙一难民营 15岁女孩凌晨被炸死\",\n      \"pubDate\": 1797724491000,\n      \"url\": \"https://flash.jin10.com/detail/20261220075451190800\",\n      \"extra\": {\n        \"hover\": \"金十数据12月20日讯，据巴勒斯坦方面当地时间19日援引加沙地带医疗部门消息，以军当天对加沙地带多地发动袭击，目前已造成5名巴勒斯坦人死亡，另有多人受伤。其中一次袭击针对加沙中部的迈加齐难民营，造成1名15岁女孩及其家人两人死亡。遇难者家属19日表示，当天凌晨，以军对难民营发动空袭。前一晚，他们一家人刚参加完一场婚礼回到家。夜里大家正在睡觉时，导弹击中他们的公寓，15岁女孩阿尔玛及其姑妈两人被炸死。\",\n        \"info\": false\n      }\n    },\n    {\n      \"id\": \"20261220075406485800\",\n      \"title\": \"古巴国家主席：美国没有正当理由能对古发动军事攻击\",\n      \"pubDate\": 1797724446000,\n      \"url\": \"https://flash.jin10.com/detail/20261220075406485800\",\n      \"extra\": {\n        \"hover\": \"金十数据12月20日讯，古巴国家主席迪亚斯-卡内尔19日表示，美国没有任何军事、安全或其他性质的依据，能够为其对古巴发动军事攻击提供正当理由。据古巴共产党中央机关报《格拉玛报》报道，迪亚斯-卡内尔在古巴第十届全国人民政权代表大会第八次会议闭幕会上说，今年古巴曾与美国政府直接沟通，试图通过严肃且负责任的对话解决一些分歧，但美方继续咄咄逼人，频繁采取新的胁迫措施，反复威胁入侵。\",\n        \"info\": false\n      }\n    },\n    {\n      \"id\": \"20261220060521583800\",\n      \"title\": \"中国地震台网正式测定：12月20日05时36分在土耳其（北纬38.95度，东经43.75度）发生5.5级地震，震源深度10千米。\",\n      \"pubDate\": 1797717921000,\n      \"url\": \"https://flash.jin10.com/detail/20261220060521583800\",\n      \"extra\": {\n        \"info\": false\n      }\n    },\n    {\n      \"id\": \"20261220060435583800\",\n      \"title\": \"苏丹西部遭无人机袭击 造成数十人伤亡\",\n      \"pubDate\": 1797717875000,\n      \"url\": \"https://flash.jin10.com/detail/20261220060435583800\",\n      \"extra\": {\n        \"hover\": \"金十数据12月20日讯，当地时间12月19日，苏丹西部南达尔富尔州首府尼亚拉市遭遇大规模无人机袭击，造成数十名平民伤亡。目击者表示，当地一处流离失所者营地和一个市场分别遭到袭击。其中，流离失所者营地遇袭造成10名平民死亡、6人受伤；市场遇袭则造成数十人伤亡。\",\n        \"info\": false\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:59.577Z",
+      "finishedAt": "2026-12-20T00:00:59.729Z"
+    },
+    {
+      "source": "iqiyi-hot-ranklist",
+      "category": "iqiyi",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"iqiyi-hot-ranklist\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": 5585179985456401,\n      \"title\": \"云初令\",\n      \"url\": \"https://www.iqiyi.com/v_z1b536nwag.html\",\n      \"pubDate\": \"2026-12-9\",\n      \"extra\": {\n        \"info\": \"虞书欣张云龙复仇爽斗\",\n        \"hover\": \"前世，勋贵之女云初下嫁寒门，为夫君筹谋、为夫家遮风挡雨，却换来背叛毒杀与满门血祭。她发誓，若有来生，必让背叛者尝尽百倍之苦。她拼尽全力挣脱无限命运循环，重来一次，以温婉为刃、冷意为盾，步步为营，暗中搅动朝局风云。她要让欺她之人血债血偿，也要在这乱世之中，为自己而活。\",\n        \"tag\": \"复仇;古装;内地\"\n      }\n    },\n    {\n      \"id\": 2832146796149801,\n      \"title\": \"心诉\",\n      \"url\": \"https://www.iqiyi.com/v_1f4nyu05vso.html\",\n      \"pubDate\": \"2026-12-18\",\n      \n...[summary 已截断，完整输出共 2124 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:59.401Z",
+          "finishedAt": "2026-12-20T00:00:59.751Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "云初令",
+        "心诉",
+        "宇宙闪烁请注意第2季"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"iqiyi-hot-ranklist\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": 5585179985456401,\n      \"title\": \"云初令\",\n      \"url\": \"https://www.iqiyi.com/v_z1b536nwag.html\",\n      \"pubDate\": \"2026-12-9\",\n      \"extra\": {\n        \"info\": \"虞书欣张云龙复仇爽斗\",\n        \"hover\": \"前世，勋贵之女云初下嫁寒门，为夫君筹谋、为夫家遮风挡雨，却换来背叛毒杀与满门血祭。她发誓，若有来生，必让背叛者尝尽百倍之苦。她拼尽全力挣脱无限命运循环，重来一次，以温婉为刃、冷意为盾，步步为营，暗中搅动朝局风云。她要让欺她之人血债血偿，也要在这乱世之中，为自己而活。\",\n        \"tag\": \"复仇;古装;内地\"\n      }\n    },\n    {\n      \"id\": 2832146796149801,\n      \"title\": \"心诉\",\n      \"url\": \"https://www.iqiyi.com/v_1f4nyu05vso.html\",\n      \"pubDate\": \"2026-12-18\",\n      \"extra\": {\n        \"info\": \"辩非胜负 诉为人心\",\n        \"hover\": \"冷静理智的检察官徐如林在一次庭审中重逢了昔日徒弟罗迅，已经身为律师的罗迅与师父针锋相对，成了一对知己知彼的敌手。三年前因一桩旧案，罗迅离开检察院。她再次归来带着一个清晰的目标：打败徐如林。而徐如林坦然接招，二人屡屡交手。随着再遇与对垒，罗迅逐渐意识到徐如林的良苦用心，二人对峙的尖刺被软化，误会逐渐消融。徐如林看到了罗迅的成长，也被她的光芒温暖，二人互相治愈，彼此改变，在不同的阵营里，共同守护了内心的正义。\",\n        \"tag\": \"罪案;犯罪;剧情;当代;内地\"\n      }\n    },\n    {\n      \"id\": 6206056351576301,\n      \"title\": \"宇宙闪烁请注意第2季\",\n      \"url\": \"https://www.iqiyi.com/v_1eaop72vwxc.html\",\n      \"pubDate\": \"2026-12-12\",\n      \"extra\": {\n        \"info\": \"宇宙爆闪团回归\",\n        \"hover\": \"“宇宙爆闪团”回归，“疯癫”加码，真性情不打折。抽象游戏全面升级，每一站都在刷新“离谱”上限，硬核挑战全程高能不断档。各路顶级好友随时空降，兄弟见面就是互怼、互坑、互不放过，笑点层层加码，群像场面疯狂炸场。越抽象越上头，越“疯”越快乐，这一季，一起炸出一整个新宇宙！\",\n        \"tag\": \"真人秀;游戏娱乐;游戏;搞笑;内地\"\n      }\n    },\n    {\n      \"id\": 3190714930072901,\n      \"title\": \"两京十五日\",\n      \"url\": \"https://www.iqiyi.com/v_1ewmjgivkm4.html\",\n      \"pubDate\": \"2026-11-20\",\n      \"extra\": {\n        \"info\": \"限时闯关“京”险不断\",\n        \"hover\": \"改编自马伯庸所著同名小说，讲述了身在南京的太子朱瞻基被卷入惊天阴谋之际，与捕快吴定缘、女医苏荆溪和小官于谦一道躲开层层追捕，在十五日内借道大运河返回京城受诏的故事。\",\n        \"tag\": \"古装;内地\"\n      }\n    },\n    {\n      \"id\": 1669006320781500,\n      \"title\": \"心迷宫之三重罪\",\n      \"url\": \"https://www.iqiyi.com/v_fibbimjhzk.html\",\n      \"extra\": {\n        \"info\": \"姜武雷佳音一棺三尸案\",\n        \"hover\": \"一座偏远的山村，一场诡异的葬礼，一具身份成谜的焦尸，将原本平静的村庄卷入一场扑朔迷离的风波。村长肖卫国（姜武饰演）、儿子肖宗耀（杜光祎饰演）、寡妇丽琴（范祎琳饰演）、小卖铺店老板大壮（顾鑫饰演），以及村里形形色色的普通人，因为各自的秘密、欲望与选择，逐渐被牵扯进同一场迷局。有人试图掩盖真相，有人急于撇清关系，有人想要逃离困境，却不知不觉让事情变得更加复杂。随着警方介入调查，一条条看似独立的线索逐渐交织，人物之间隐藏的关系和不为人知的秘密也慢慢浮出水面……\",\n        \"tag\": \"悬疑;犯罪;小人物;警察;内地;普通话;院线\"\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:59.401Z",
+      "finishedAt": "2026-12-20T00:00:59.751Z"
+    },
+    {
+      "source": "fastbull-express",
+      "category": "fastbull",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"fastbull-express\",\n  \"count\": 0,\n  \"items\": []\n}\n",
+          "startedAt": "2026-12-20T00:00:57.962Z",
+          "finishedAt": "2026-12-20T00:00:59.853Z"
+        }
+      ],
+      "status": "empty",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"fastbull-express\",\n  \"count\": 0,\n  \"items\": []\n}\n",
+      "startedAt": "2026-12-20T00:00:57.962Z",
+      "finishedAt": "2026-12-20T00:00:59.853Z"
+    },
+    {
+      "source": "juejin",
+      "category": "juejin",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"juejin\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"7720206215184007206\",\n      \"title\": \"同时跑 4 个 AI Agent 后，我才发现最先不够用的是屏幕\",\n      \"url\": \"https://juejin.cn/post/7720206215184007206\"\n    },\n    {\n      \"id\": \"7719813835267784755\",\n      \"title\": \"🤖Prompt、Context、Harness 之后，Goal Engineering 为什么成了新顶层？\",\n      \"url\": \"https://juejin.cn/post/7719813835267784755\"\n    },\n    {\n      \"id\": \"7720228514255011859\",\n      \"title\": \"GPT-6.3 封神视频被打假：AI 圈最厉害的技术是剪辑\",\n      \"url\": \"https://juejin.cn/post/7720228514255011859\"\n    },\n    {\n      \"id\": \"7720244161286897679\",\n      \"title\": \"20\n...[summary 已截断，完整输出共 853 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:59.729Z",
+          "finishedAt": "2026-12-20T00:00:59.861Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "同时跑 4 个 AI Agent 后，我才发现最先不够用的是屏幕",
+        "🤖Prompt、Context、Harness 之后，Goal Engineering 为什么成了新顶层？",
+        "GPT-6.3 封神视频被打假：AI 圈最厉害的技术是剪辑"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"juejin\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"7720206215184007206\",\n      \"title\": \"同时跑 4 个 AI Agent 后，我才发现最先不够用的是屏幕\",\n      \"url\": \"https://juejin.cn/post/7720206215184007206\"\n    },\n    {\n      \"id\": \"7719813835267784755\",\n      \"title\": \"🤖Prompt、Context、Harness 之后，Goal Engineering 为什么成了新顶层？\",\n      \"url\": \"https://juejin.cn/post/7719813835267784755\"\n    },\n    {\n      \"id\": \"7720228514255011859\",\n      \"title\": \"GPT-6.3 封神视频被打假：AI 圈最厉害的技术是剪辑\",\n      \"url\": \"https://juejin.cn/post/7720228514255011859\"\n    },\n    {\n      \"id\": \"7720244161286897679\",\n      \"title\": \"2027：AI 迎来十倍加速\",\n      \"url\": \"https://juejin.cn/post/7720244161286897679\"\n    },\n    {\n      \"id\": \"7719787604895793179\",\n      \"title\": \"Flutter 重构 iOS PlatformView： UIKit 合成逻辑重新拆分\",\n      \"url\": \"https://juejin.cn/post/7719787604895793179\"\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:59.729Z",
+      "finishedAt": "2026-12-20T00:00:59.861Z"
+    },
+    {
+      "source": "linuxdo",
+      "category": "linuxdo",
+      "envVars": [],
+      "retried": true,
+      "attempts": [
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"linuxdo\\\": [GET] \\\"https://linux.do/latest.rss\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:00:59.862Z",
+          "finishedAt": "2026-12-20T00:00:59.908Z"
+        },
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 15000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"linuxdo\\\": [GET] \\\"https://linux.do/latest.rss\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:00:59.908Z",
+          "finishedAt": "2026-12-20T00:00:59.939Z"
+        }
+      ],
+      "status": "nonzero",
+      "exitCode": 2,
+      "signal": null,
+      "timeoutMs": 15000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "{\"error\":\"Fetch failed for \\\"linuxdo\\\": [GET] \\\"https://linux.do/latest.rss\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}",
+      "stderr": "{\"error\":\"Fetch failed for \\\"linuxdo\\\": [GET] \\\"https://linux.do/latest.rss\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:00:59.908Z",
+      "finishedAt": "2026-12-20T00:00:59.939Z"
+    },
+    {
+      "source": "fastbull",
+      "category": "fastbull",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"fastbull\",\n  \"count\": 0,\n  \"items\": []\n}\n",
+          "startedAt": "2026-12-20T00:00:57.920Z",
+          "finishedAt": "2026-12-20T00:00:59.961Z"
+        }
+      ],
+      "status": "empty",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"fastbull\",\n  \"count\": 0,\n  \"items\": []\n}\n",
+      "startedAt": "2026-12-20T00:00:57.920Z",
+      "finishedAt": "2026-12-20T00:00:59.961Z"
+    },
+    {
+      "source": "linuxdo-hot",
+      "category": "linuxdo",
+      "envVars": [],
+      "retried": true,
+      "attempts": [
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"linuxdo-hot\\\": [GET] \\\"https://linux.do/top/daily.rss\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:00:59.939Z",
+          "finishedAt": "2026-12-20T00:00:59.970Z"
+        },
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 15000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"linuxdo-hot\\\": [GET] \\\"https://linux.do/top/daily.rss\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:00:59.970Z",
+          "finishedAt": "2026-12-20T00:01:00.001Z"
+        }
+      ],
+      "status": "nonzero",
+      "exitCode": 2,
+      "signal": null,
+      "timeoutMs": 15000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "{\"error\":\"Fetch failed for \\\"linuxdo-hot\\\": [GET] \\\"https://linux.do/top/daily.rss\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}",
+      "stderr": "{\"error\":\"Fetch failed for \\\"linuxdo-hot\\\": [GET] \\\"https://linux.do/top/daily.rss\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:00:59.970Z",
+      "finishedAt": "2026-12-20T00:01:00.001Z"
+    },
+    {
+      "source": "linuxdo-latest",
+      "category": "linuxdo",
+      "envVars": [],
+      "retried": true,
+      "attempts": [
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"linuxdo-latest\\\": [GET] \\\"https://linux.do/latest.rss\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:00:59.962Z",
+          "finishedAt": "2026-12-20T00:00:59.994Z"
+        },
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 15000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"linuxdo-latest\\\": [GET] \\\"https://linux.do/latest.rss\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:00:59.994Z",
+          "finishedAt": "2026-12-20T00:01:00.024Z"
+        }
+      ],
+      "status": "nonzero",
+      "exitCode": 2,
+      "signal": null,
+      "timeoutMs": 15000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "{\"error\":\"Fetch failed for \\\"linuxdo-latest\\\": [GET] \\\"https://linux.do/latest.rss\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}",
+      "stderr": "{\"error\":\"Fetch failed for \\\"linuxdo-latest\\\": [GET] \\\"https://linux.do/latest.rss\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:00:59.994Z",
+      "finishedAt": "2026-12-20T00:01:00.024Z"
+    },
+    {
+      "source": "fastbull-news",
+      "category": "fastbull",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"fastbull-news\",\n  \"count\": 0,\n  \"items\": []\n}\n",
+          "startedAt": "2026-12-20T00:00:58.272Z",
+          "finishedAt": "2026-12-20T00:01:00.394Z"
+        }
+      ],
+      "status": "empty",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"fastbull-news\",\n  \"count\": 0,\n  \"items\": []\n}\n",
+      "startedAt": "2026-12-20T00:00:58.272Z",
+      "finishedAt": "2026-12-20T00:01:00.394Z"
+    },
+    {
+      "source": "nowcoder",
+      "category": "nowcoder",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"nowcoder\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"963219445793529856\",\n      \"title\": \"从0实习到小红书 Agent 研发：我在互联网寒冬的真实求职历程\",\n      \"url\": \"https://www.nowcoder.com/discuss/963219445793529856\"\n    },\n    {\n      \"id\": \"963142480780627968\",\n      \"title\": \"懂行的老年人来看看\",\n      \"url\": \"https://www.nowcoder.com/discuss/963142480780627968\"\n    },\n    {\n      \"title\": \"华为AI总包49w\"\n    },\n    {\n      \"id\": \"963535393947754496\",\n      \"title\": \"27届offer求帮选\",\n      \"url\": \"https://www.nowcoder.com/discuss/963535393947754496\"\n    },\n    {\n      \"id\": \"8e4b9d815ad84fbea00ade2990f9e224\",\n  \n...[summary 已截断，完整输出共 733 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:01:00.396Z",
+          "finishedAt": "2026-12-20T00:01:00.617Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "从0实习到小红书 Agent 研发：我在互联网寒冬的真实求职历程",
+        "懂行的老年人来看看",
+        "华为AI总包49w"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"nowcoder\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"963219445793529856\",\n      \"title\": \"从0实习到小红书 Agent 研发：我在互联网寒冬的真实求职历程\",\n      \"url\": \"https://www.nowcoder.com/discuss/963219445793529856\"\n    },\n    {\n      \"id\": \"963142480780627968\",\n      \"title\": \"懂行的老年人来看看\",\n      \"url\": \"https://www.nowcoder.com/discuss/963142480780627968\"\n    },\n    {\n      \"title\": \"华为AI总包49w\"\n    },\n    {\n      \"id\": \"963535393947754496\",\n      \"title\": \"27届offer求帮选\",\n      \"url\": \"https://www.nowcoder.com/discuss/963535393947754496\"\n    },\n    {\n      \"id\": \"8e4b9d815ad84fbea00ade2990f9e224\",\n      \"title\": \"28届双非的2026实习之旅\",\n      \"url\": \"https://www.nowcoder.com/feed/main/detail/8e4b9d815ad84fbea00ade2990f9e224\"\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:01:00.396Z",
+      "finishedAt": "2026-12-20T00:01:00.617Z"
+    },
+    {
+      "source": "kuaishou",
+      "category": "kuaishou",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"kuaishou\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"澳门回归27周年\",\n      \"title\": \"澳门回归27周年\",\n      \"url\": \"https://www.kuaishou.com/search/video?searchKey=%E6%BE%B3%E9%97%A8%E5%9B%9E%E5%BD%9227%E5%91%A8%E5%B9%B4\",\n      \"extra\": {\n        \"icon\": null\n      }\n    },\n    {\n      \"id\": \"考研英语一难度\",\n      \"title\": \"考研英语一难度\",\n      \"url\": \"https://www.kuaishou.com/search/video?searchKey=%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80%E9%9A%BE%E5%BA%A6\",\n      \"extra\": {\n        \"icon\": null\n      }\n    },\n    {\n      \"id\": \"我国能源家底更加殷实\",\n      \"title\": \"我国能源家底更加殷实\",\n      \"url\": \"https\n...[summary 已截断，完整输出共 1511 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:00:59.853Z",
+          "finishedAt": "2026-12-20T00:01:00.662Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "澳门回归27周年",
+        "考研英语一难度",
+        "我国能源家底更加殷实"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"kuaishou\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"澳门回归27周年\",\n      \"title\": \"澳门回归27周年\",\n      \"url\": \"https://www.kuaishou.com/search/video?searchKey=%E6%BE%B3%E9%97%A8%E5%9B%9E%E5%BD%9227%E5%91%A8%E5%B9%B4\",\n      \"extra\": {\n        \"icon\": null\n      }\n    },\n    {\n      \"id\": \"考研英语一难度\",\n      \"title\": \"考研英语一难度\",\n      \"url\": \"https://www.kuaishou.com/search/video?searchKey=%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80%E9%9A%BE%E5%BA%A6\",\n      \"extra\": {\n        \"icon\": null\n      }\n    },\n    {\n      \"id\": \"我国能源家底更加殷实\",\n      \"title\": \"我国能源家底更加殷实\",\n      \"url\": \"https://www.kuaishou.com/search/video?searchKey=%E6%88%91%E5%9B%BD%E8%83%BD%E6%BA%90%E5%AE%B6%E5%BA%95%E6%9B%B4%E5%8A%A0%E6%AE%B7%E5%AE%9E\",\n      \"extra\": {\n        \"icon\": null\n      }\n    },\n    {\n      \"id\": \"长春大冬会有人加练到很晚\",\n      \"title\": \"长春大冬会有人加练到很晚\",\n      \"url\": \"https://www.kuaishou.com/search/video?searchKey=%E9%95%BF%E6%98%A5%E5%A4%A7%E5%86%AC%E4%BC%9A%E6%9C%89%E4%BA%BA%E5%8A%A0%E7%BB%83%E5%88%B0%E5%BE%88%E6%99%9A\",\n      \"extra\": {\n        \"icon\": \"https://p66.a.yximgs.com/udata/pkg/nebula-app/rank_tag_new3x.png\"\n      }\n    },\n    {\n      \"id\": \"史上最冷广马开跑选手喊不冷\",\n      \"title\": \"史上最冷广马开跑选手喊不冷\",\n      \"url\": \"https://www.kuaishou.com/search/video?searchKey=%E5%8F%B2%E4%B8%8A%E6%9C%80%E5%86%B7%E5%B9%BF%E9%A9%AC%E5%BC%80%E8%B7%91%E9%80%89%E6%89%8B%E5%96%8A%E4%B8%8D%E5%86%B7\",\n      \"extra\": {\n        \"icon\": \"https://p66.a.yximgs.com/udata/pkg/nebula-app/rank_tag_new3x.png\"\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:00:59.853Z",
+      "finishedAt": "2026-12-20T00:01:00.662Z"
+    },
+    {
+      "source": "pcbeta-windows",
+      "category": "pcbeta",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"pcbeta-windows\\\": [GET] \\\"https://bbs.pcbeta.com/forum.php?mod=rss&fid=548&auth=0\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:01:00.618Z",
+          "finishedAt": "2026-12-20T00:01:00.734Z"
+        }
+      ],
+      "status": "nonzero",
+      "exitCode": 2,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "{\"error\":\"Fetch failed for \\\"pcbeta-windows\\\": [GET] \\\"https://bbs.pcbeta.com/forum.php?mod=rss&fid=548&auth=0\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}",
+      "stderr": "{\"error\":\"Fetch failed for \\\"pcbeta-windows\\\": [GET] \\\"https://bbs.pcbeta.com/forum.php?mod=rss&fid=548&auth=0\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:01:00.618Z",
+      "finishedAt": "2026-12-20T00:01:00.734Z"
+    },
+    {
+      "source": "producthunt",
+      "category": "producthunt",
+      "envVars": [
+        "PRODUCTHUNT_API_TOKEN"
+      ],
+      "retried": false,
+      "attempts": [],
+      "status": "skipenv",
+      "exitCode": null,
+      "signal": null,
+      "timeoutMs": null,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "缺少环境变量: PRODUCTHUNT_API_TOKEN",
+      "stderr": "",
+      "stdout": "",
+      "startedAt": null,
+      "finishedAt": null
+    },
+    {
+      "source": "pcbeta-windows11",
+      "category": "pcbeta",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"pcbeta-windows11\\\": [GET] \\\"https://bbs.pcbeta.com/forum.php?mod=rss&fid=563&auth=0\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:01:00.662Z",
+          "finishedAt": "2026-12-20T00:01:00.748Z"
+        }
+      ],
+      "status": "nonzero",
+      "exitCode": 2,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "{\"error\":\"Fetch failed for \\\"pcbeta-windows11\\\": [GET] \\\"https://bbs.pcbeta.com/forum.php?mod=rss&fid=563&auth=0\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}",
+      "stderr": "{\"error\":\"Fetch failed for \\\"pcbeta-windows11\\\": [GET] \\\"https://bbs.pcbeta.com/forum.php?mod=rss&fid=563&auth=0\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:01:00.662Z",
+      "finishedAt": "2026-12-20T00:01:00.748Z"
+    },
+    {
+      "source": "qqvideo-tv-hotsearch",
+      "category": "qqvideo",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"qqvideo-tv-hotsearch\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"mzc002008mqkh7a\",\n      \"title\": \"新聊斋\",\n      \"url\": \"https://v.qq.com/x/cover/mzc002008mqkh7a.html\",\n      \"pubDate\": \"2026-12-20\",\n      \"extra\": {\n        \"hover\": \"奇谈志怪百态人心\"\n      }\n    },\n    {\n      \"id\": \"mzc00200y8cgfo1\",\n      \"title\": \"雪中悍刀行第二季\",\n      \"url\": \"https://v.qq.com/x/cover/mzc00200y8cgfo1.html\",\n      \"pubDate\": \"2026-12-20\",\n      \"extra\": {\n        \"hover\": \"徐凤年独闯北莽\"\n      }\n    },\n    {\n      \"id\": \"mzc00200twnytas\",\n      \"title\": \"此刻的生活\",\n      \"url\": \"https://v.qq.com/x/cover/mzc0020\n...[summary 已截断，完整输出共 1147 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:01:00.734Z",
+          "finishedAt": "2026-12-20T00:01:00.941Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "新聊斋",
+        "雪中悍刀行第二季",
+        "此刻的生活"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"qqvideo-tv-hotsearch\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"mzc002008mqkh7a\",\n      \"title\": \"新聊斋\",\n      \"url\": \"https://v.qq.com/x/cover/mzc002008mqkh7a.html\",\n      \"pubDate\": \"2026-12-20\",\n      \"extra\": {\n        \"hover\": \"奇谈志怪百态人心\"\n      }\n    },\n    {\n      \"id\": \"mzc00200y8cgfo1\",\n      \"title\": \"雪中悍刀行第二季\",\n      \"url\": \"https://v.qq.com/x/cover/mzc00200y8cgfo1.html\",\n      \"pubDate\": \"2026-12-20\",\n      \"extra\": {\n        \"hover\": \"徐凤年独闯北莽\"\n      }\n    },\n    {\n      \"id\": \"mzc00200twnytas\",\n      \"title\": \"此刻的生活\",\n      \"url\": \"https://v.qq.com/x/cover/mzc00200twnytas.html\",\n      \"pubDate\": \"2026-12-20\",\n      \"extra\": {\n        \"hover\": \"唐嫣俞飞鸿中女天团集结\"\n      }\n    },\n    {\n      \"id\": \"mzc00200idj3iyc\",\n      \"title\": \"她们的罪名\",\n      \"url\": \"https://v.qq.com/x/cover/mzc00200idj3iyc.html\",\n      \"pubDate\": \"2026-12-20\",\n      \"extra\": {\n        \"hover\": \"七宗罪！双女警读心猎凶\"\n      }\n    },\n    {\n      \"id\": \"mzc0020020cyvqh\",\n      \"title\": \"雪中悍刀行\",\n      \"url\": \"https://v.qq.com/x/cover/mzc0020020cyvqh.html\",\n      \"pubDate\": \"2026-12-20\",\n      \"extra\": {\n        \"hover\": \"张若昀搅动庙堂江湖\"\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:01:00.734Z",
+      "finishedAt": "2026-12-20T00:01:00.941Z"
+    },
+    {
+      "source": "smzdm",
+      "category": "smzdm",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"smzdm\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"https://post.smzdm.com/p/ad7olkgk/\",\n      \"title\": \"599元超级小爱来了：老款小爱用户换还是改？\",\n      \"url\": \"https://post.smzdm.com/p/ad7olkgk/\",\n      \"pubDate\": 1797724553000,\n      \"extra\": {\n        \"hover\": \"12月10日，小米新品发布会上的球形新音箱亮相。12月11日，雷军宣布它全渠道开售。小爱用户群里的反应一半兴奋一半扎心：官方大模型终于来了，可家里那台老音箱，还是当年那个\\\"人工智障\\\"。微博微博599元...\"\n      }\n    },\n    {\n      \"id\": \"https://post.smzdm.com/p/am9o0lep/\",\n      \"title\": \"笔记本普涨三到五成，旧电脑卖疯了：现在买、等还是淘二手？\",\n      \"url\": \"https://post.smzdm.com/p/am9o0lep/\",\n      \"pubDate\": 1797724492000,\n      \"extra\": {\n        \"h\n...[summary 已截断，完整输出共 1757 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:01:00.748Z",
+          "finishedAt": "2026-12-20T00:01:01.019Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "599元超级小爱来了：老款小爱用户换还是改？",
+        "笔记本普涨三到五成，旧电脑卖疯了：现在买、等还是淘二手？",
+        "一降温手表就罢工：冬天掉电大多是「假死」，不是衰老"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"smzdm\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"https://post.smzdm.com/p/ad7olkgk/\",\n      \"title\": \"599元超级小爱来了：老款小爱用户换还是改？\",\n      \"url\": \"https://post.smzdm.com/p/ad7olkgk/\",\n      \"pubDate\": 1797724553000,\n      \"extra\": {\n        \"hover\": \"12月10日，小米新品发布会上的球形新音箱亮相。12月11日，雷军宣布它全渠道开售。小爱用户群里的反应一半兴奋一半扎心：官方大模型终于来了，可家里那台老音箱，还是当年那个\\\"人工智障\\\"。微博微博599元...\"\n      }\n    },\n    {\n      \"id\": \"https://post.smzdm.com/p/am9o0lep/\",\n      \"title\": \"笔记本普涨三到五成，旧电脑卖疯了：现在买、等还是淘二手？\",\n      \"url\": \"https://post.smzdm.com/p/am9o0lep/\",\n      \"pubDate\": 1797724492000,\n      \"extra\": {\n        \"hover\": \"观望了大半年换电脑的朋友，这周打开页面大概率会愣一下：同款联想Y7000P，前阵子八九千拿下，现在同配置要1.2万。媒体走访杭州、深圳的电脑城，笔记本普涨三到五成，原先买顶配的钱如今只能买中配甚至入门...\"\n      }\n    },\n    {\n      \"id\": \"https://post.smzdm.com/p/awwml23g/\",\n      \"title\": \"一降温手表就罢工：冬天掉电大多是「假死」，不是衰老\",\n      \"url\": \"https://post.smzdm.com/p/awwml23g/\",\n      \"pubDate\": 1797724562000,\n      \"extra\": {\n        \"hover\": \"早上出门前刚拔下充电器，100%满电；通勤路上在站台冻了十五分钟，抬手一看剩63%；等你走到公司，它干脆在你手腕上黑屏关机了，关机前明明还有20%的电。先别骂电池，也别急着下单换表。苹果手表一到冬天就...\"\n      }\n    },\n    {\n      \"id\": \"https://post.smzdm.com/p/aomg63l6/\",\n      \"title\": \"红果免广告别连买日卡：月卡30元一直在，代充只省2.4元\",\n      \"url\": \"https://post.smzdm.com/p/aomg63l6/\",\n      \"pubDate\": 1797724694000,\n      \"extra\": {\n        \"hover\": \"12月15日下午起，一部分红果用户在播放页看到了一个新弹窗：「免广告畅看短剧」，说明写着\\\"1天内所有剧免广告\\\"，标价7.9元，优惠价1.9元。#红果付费免广告# 当天冲上微博热搜。知乎知乎之后四天，这...\"\n      }\n    },\n    {\n      \"id\": \"https://post.smzdm.com/p/axk68nw2/\",\n      \"title\": \"Helium口碑48小时两极：模型没变，你跑的可能是错误档位\",\n      \"url\": \"https://post.smzdm.com/p/axk68nw2/\",\n      \"pubDate\": 1797724720000,\n      \"extra\": {\n        \"hover\": \"昨晚，Gemini Helium还顶着「综合智能指数追平Claude Opus 5.5、任务成本只有后者三分之一左右」的名头发布。今天社区风向就变成「口碑反转、幻觉爆炸」，两边都在晒截图，好像谁都没说...\"\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:01:00.748Z",
+      "finishedAt": "2026-12-20T00:01:01.019Z"
+    },
+    {
+      "source": "mktnews",
+      "category": "mktnews",
+      "envVars": [],
+      "retried": true,
+      "attempts": [
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"mktnews\\\": [GET] \\\"https://api.mktnews.net/api/flash?type=0&limit=50\\\": <no response> ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:01:00.001Z",
+          "finishedAt": "2026-12-20T00:01:00.725Z"
+        },
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 15000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"mktnews\\\": [GET] \\\"https://api.mktnews.net/api/flash?type=0&limit=50\\\": <no response> ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:01:00.725Z",
+          "finishedAt": "2026-12-20T00:01:01.152Z"
+        }
+      ],
+      "status": "nonzero",
+      "exitCode": 2,
+      "signal": null,
+      "timeoutMs": 15000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "{\"error\":\"Fetch failed for \\\"mktnews\\\": [GET] \\\"https://api.mktnews.net/api/flash?type=0&limit=50\\\": <no response> ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()\",\"code\":\"FETCH_ERROR\"}",
+      "stderr": "{\"error\":\"Fetch failed for \\\"mktnews\\\": [GET] \\\"https://api.mktnews.net/api/flash?type=0&limit=50\\\": <no response> ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()\",\"code\":\"FETCH_ERROR\"}\n",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:01:00.725Z",
+      "finishedAt": "2026-12-20T00:01:01.152Z"
+    },
+    {
+      "source": "mktnews-flash",
+      "category": "mktnews",
+      "envVars": [],
+      "retried": true,
+      "attempts": [
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"mktnews-flash\\\": [GET] \\\"https://api.mktnews.net/api/flash?type=0&limit=50\\\": <no response> ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:01:00.025Z",
+          "finishedAt": "2026-12-20T00:01:00.684Z"
+        },
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 15000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"mktnews-flash\\\": [GET] \\\"https://api.mktnews.net/api/flash?type=0&limit=50\\\": <no response> ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:01:00.684Z",
+          "finishedAt": "2026-12-20T00:01:01.159Z"
+        }
+      ],
+      "status": "nonzero",
+      "exitCode": 2,
+      "signal": null,
+      "timeoutMs": 15000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "{\"error\":\"Fetch failed for \\\"mktnews-flash\\\": [GET] \\\"https://api.mktnews.net/api/flash?type=0&limit=50\\\": <no response> ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()\",\"code\":\"FETCH_ERROR\"}",
+      "stderr": "{\"error\":\"Fetch failed for \\\"mktnews-flash\\\": [GET] \\\"https://api.mktnews.net/api/flash?type=0&limit=50\\\": <no response> ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()\",\"code\":\"FETCH_ERROR\"}\n",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:01:00.684Z",
+      "finishedAt": "2026-12-20T00:01:01.159Z"
+    },
+    {
+      "source": "sputniknewscn",
+      "category": "sputniknewscn",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"sputniknewscn\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"url\": \"https://sputniknews.cn/20261220/1074739455.html\",\n      \"title\": \"美国务院：美国欢迎日本通过修订后的“安保三文件” \",\n      \"id\": \"/20261220/1074739455.html\",\n      \"extra\": {\n        \"date\": 1797724749000\n      }\n    },\n    {\n      \"url\": \"https://sputniknews.cn/20261220/1074739347.html\",\n      \"title\": \"法国内政部：抗议活动拘留人数升至662人 \",\n      \"id\": \"/20261220/1074739347.html\",\n      \"extra\": {\n        \"date\": 1797723300000\n      }\n    },\n    {\n      \"url\": \"https://sputniknews.cn/20261220/1074739245.html\",\n      \"title\": \"俄外交部驳斥日本大使“俄非铁板一块”言论 \",\n  \n...[summary 已截断，完整输出共 1137 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:01:01.019Z",
+          "finishedAt": "2026-12-20T00:01:01.323Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "美国务院：美国欢迎日本通过修订后的“安保三文件” ",
+        "法国内政部：抗议活动拘留人数升至662人 ",
+        "俄外交部驳斥日本大使“俄非铁板一块”言论 "
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"sputniknewscn\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"url\": \"https://sputniknews.cn/20261220/1074739455.html\",\n      \"title\": \"美国务院：美国欢迎日本通过修订后的“安保三文件” \",\n      \"id\": \"/20261220/1074739455.html\",\n      \"extra\": {\n        \"date\": 1797724749000\n      }\n    },\n    {\n      \"url\": \"https://sputniknews.cn/20261220/1074739347.html\",\n      \"title\": \"法国内政部：抗议活动拘留人数升至662人 \",\n      \"id\": \"/20261220/1074739347.html\",\n      \"extra\": {\n        \"date\": 1797723300000\n      }\n    },\n    {\n      \"url\": \"https://sputniknews.cn/20261220/1074739245.html\",\n      \"title\": \"俄外交部驳斥日本大使“俄非铁板一块”言论 \",\n      \"id\": \"/20261220/1074739245.html\",\n      \"extra\": {\n        \"date\": 1797722638000\n      }\n    },\n    {\n      \"url\": \"https://sputniknews.cn/20261220/1074739133.html\",\n      \"title\": \"普京：外国情报机构企图破坏俄罗斯主权 \",\n      \"id\": \"/20261220/1074739133.html\",\n      \"extra\": {\n        \"date\": 1797722482000\n      }\n    },\n    {\n      \"url\": \"https://sputniknews.cn/20261220/1074739017.html\",\n      \"title\": \"俄外交部：俄方一年半内已从乌方接回逾5100名被俘人员 \",\n      \"id\": \"/20261220/1074739017.html\",\n      \"extra\": {\n        \"date\": 1797706320000\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:01:01.019Z",
+      "finishedAt": "2026-12-20T00:01:01.323Z"
+    },
+    {
+      "source": "tencent-hot",
+      "category": "tencent",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"tencent-hot\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"20261219A0C1VD00\",\n      \"title\": \"“日本代表团今日起访华”\",\n      \"url\": \"https://view.inews.qq.com/a/20261219A0C1VD00\",\n      \"extra\": {\n        \"hover\": \"12月19日，参考消息援引日本共同社报道称，日本关西经济联合会、大阪商工会议所等派代表团于12月20日至22日访问北京。访华团规模约80人，由关经联会长松本正义和大商主席鸟井信吾担任团长。日本关西经济界已累计8次派遣访华团。\"\n      }\n    },\n    {\n      \"id\": \"20261219A0E3PI00\",\n      \"title\": \"中央气象台解除暴雪黄色预警，安徽浙江等地仍有大雪\",\n      \"url\": \"https://view.inews.qq.com/a/20261219A0E3PI00\",\n      \"extra\": {\n        \"hover\": \"12月19日18时，中央气象台解除暴雪黄色预警，原因是降雪范围减小、强度减弱。但预计19日20时至20日20时，安徽东南部、浙江中北部等地部分地区\n...[summary 已截断，完整输出共 1560 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:01:01.323Z",
+          "finishedAt": "2026-12-20T00:01:01.522Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "“日本代表团今日起访华”",
+        "中央气象台解除暴雪黄色预警，安徽浙江等地仍有大雪",
+        "国家能源局：11月全社会用电量同比增长4.3%，创下半年来最高增速"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"tencent-hot\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"20261219A0C1VD00\",\n      \"title\": \"“日本代表团今日起访华”\",\n      \"url\": \"https://view.inews.qq.com/a/20261219A0C1VD00\",\n      \"extra\": {\n        \"hover\": \"12月19日，参考消息援引日本共同社报道称，日本关西经济联合会、大阪商工会议所等派代表团于12月20日至22日访问北京。访华团规模约80人，由关经联会长松本正义和大商主席鸟井信吾担任团长。日本关西经济界已累计8次派遣访华团。\"\n      }\n    },\n    {\n      \"id\": \"20261219A0E3PI00\",\n      \"title\": \"中央气象台解除暴雪黄色预警，安徽浙江等地仍有大雪\",\n      \"url\": \"https://view.inews.qq.com/a/20261219A0E3PI00\",\n      \"extra\": {\n        \"hover\": \"12月19日18时，中央气象台解除暴雪黄色预警，原因是降雪范围减小、强度减弱。但预计19日20时至20日20时，安徽东南部、浙江中北部等地部分地区有大雪，局地暴雪10到13毫米。\"\n      }\n    },\n    {\n      \"id\": \"20261219A0FY6C00\",\n      \"title\": \"国家能源局：11月全社会用电量同比增长4.3%，创下半年来最高增速\",\n      \"url\": \"https://view.inews.qq.com/a/20261219A0FY6C00\",\n      \"extra\": {\n        \"hover\": \"12月19日，国家能源局公布，11月全社会用电量达8720亿千瓦时，同比增长4.3%，较9月、10月提高3.1和2.8个百分点，为下半年最高增速。11月工业用电量5716亿千瓦时，增长2.1%，充换电服务业用电量增长67.2%。\"\n      }\n    },\n    {\n      \"id\": \"20261219A0E1IL00\",\n      \"title\": \"金饰克价年内已暴跌超600元，跌至1106元\",\n      \"url\": \"https://view.inews.qq.com/a/20261219A0E1IL00\",\n      \"extra\": {\n        \"hover\": \"12月19日，国内黄金饰品价格对比显示，周生生足金首饰报价每克1110元，较昨日跌9元、较年内高点跌去598元；周大福每克1111元，跌去595元；老凤祥每克1106元，跌去607元。现货黄金跌近1%，报每盎司3658美元。\"\n      }\n    },\n    {\n      \"id\": \"20261219A0FHHP00\",\n      \"title\": \"西安赛格商场发生坠亡事件，警方通报\",\n      \"url\": \"https://view.inews.qq.com/a/20261219A0FHHP00\",\n      \"extra\": {\n        \"hover\": \"12月19日，西安市公安局雁塔分局发布警情通报：17时34分，赛格国际购物中心一顾客坠楼，死者齐某（男，52岁）从六楼自行翻越栏杆后坠楼死亡。经现场勘查并初步调查，已排除刑事案件，与商场经营行为无关，相关调查及善后工作正开展中。\"\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:01:01.323Z",
+      "finishedAt": "2026-12-20T00:01:01.522Z"
+    },
+    {
+      "source": "thepaper",
+      "category": "thepaper",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"thepaper\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"34742772\",\n      \"title\": \"中央考核巡查组要看材料被告知“领导都出门了”，四川遂宁通报\",\n      \"url\": \"https://www.thepaper.cn/newsDetail_forward_34742772\",\n      \"mobileUrl\": \"https://m.thepaper.cn/newsDetail_forward_34742772\"\n    },\n    {\n      \"id\": \"34739057\",\n      \"title\": \"四人共有资产被按一人独有拍卖：三级法院不纠错，检察院介入后重审\",\n      \"url\": \"https://www.thepaper.cn/newsDetail_forward_34739057\",\n      \"mobileUrl\": \"https://m.thepaper.cn/newsDetail_forward_34739057\"\n    },\n    {\n      \"id\": \"34741715\",\n      \"title\": \"特朗普：美国不生产芯片，芯片是中国造，来自中国台湾\",\n      \"url\": \"https://w\n...[summary 已截断，完整输出共 1170 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:01:01.523Z",
+          "finishedAt": "2026-12-20T00:01:01.660Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "中央考核巡查组要看材料被告知“领导都出门了”，四川遂宁通报",
+        "四人共有资产被按一人独有拍卖：三级法院不纠错，检察院介入后重审",
+        "特朗普：美国不生产芯片，芯片是中国造，来自中国台湾"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"thepaper\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"34742772\",\n      \"title\": \"中央考核巡查组要看材料被告知“领导都出门了”，四川遂宁通报\",\n      \"url\": \"https://www.thepaper.cn/newsDetail_forward_34742772\",\n      \"mobileUrl\": \"https://m.thepaper.cn/newsDetail_forward_34742772\"\n    },\n    {\n      \"id\": \"34739057\",\n      \"title\": \"四人共有资产被按一人独有拍卖：三级法院不纠错，检察院介入后重审\",\n      \"url\": \"https://www.thepaper.cn/newsDetail_forward_34739057\",\n      \"mobileUrl\": \"https://m.thepaper.cn/newsDetail_forward_34739057\"\n    },\n    {\n      \"id\": \"34741715\",\n      \"title\": \"特朗普：美国不生产芯片，芯片是中国造，来自中国台湾\",\n      \"url\": \"https://www.thepaper.cn/newsDetail_forward_34741715\",\n      \"mobileUrl\": \"https://m.thepaper.cn/newsDetail_forward_34741715\"\n    },\n    {\n      \"id\": \"34734335\",\n      \"title\": \"言短意长丨要求学生直播带货到晚上10点？教学改革不能跑偏\",\n      \"url\": \"https://www.thepaper.cn/newsDetail_forward_34734335\",\n      \"mobileUrl\": \"https://m.thepaper.cn/newsDetail_forward_34734335\"\n    },\n    {\n      \"id\": \"34740134\",\n      \"title\": \"同曦男篮投资人实名举报黑哨，相关人士：或面临重罚\",\n      \"url\": \"https://www.thepaper.cn/newsDetail_forward_34740134\",\n      \"mobileUrl\": \"https://m.thepaper.cn/newsDetail_forward_34740134\"\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:01:01.523Z",
+      "finishedAt": "2026-12-20T00:01:01.660Z"
+    },
+    {
+      "source": "tieba",
+      "category": "tieba",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"tieba\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": 28376286,\n      \"title\": \"抗吧点评LPL纪录片\",\n      \"url\": \"https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28376286&amp;topic_name=%E6%8A%97%E5%90%A7%E7%82%B9%E8%AF%84LPL%E7%BA%AA%E5%BD%95%E7%89%87\"\n    },\n    {\n      \"id\": 28375153,\n      \"title\": \"一天三顿热饭把德国女友逼疯\",\n      \"url\": \"https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375153&amp;topic_name=%E4%B8%80%E5%A4%A9%E4%B8%89%E9%A1%BF%E7%83%AD%E9%A5%AD%E6%8A%8A%E5%BE%B7%E5%9B%BD%E5%A5%B3%E5%8F%8B%E9%80%BC%E7%96%AF\"\n    },\n    {\n      \"id\": 28375223,\n      \"title\n...[summary 已截断，完整输出共 1291 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:01:01.660Z",
+          "finishedAt": "2026-12-20T00:01:01.902Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "抗吧点评LPL纪录片",
+        "一天三顿热饭把德国女友逼疯",
+        "吧友整活复联5康之王朝"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"tieba\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": 28376286,\n      \"title\": \"抗吧点评LPL纪录片\",\n      \"url\": \"https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28376286&amp;topic_name=%E6%8A%97%E5%90%A7%E7%82%B9%E8%AF%84LPL%E7%BA%AA%E5%BD%95%E7%89%87\"\n    },\n    {\n      \"id\": 28375153,\n      \"title\": \"一天三顿热饭把德国女友逼疯\",\n      \"url\": \"https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375153&amp;topic_name=%E4%B8%80%E5%A4%A9%E4%B8%89%E9%A1%BF%E7%83%AD%E9%A5%AD%E6%8A%8A%E5%BE%B7%E5%9B%BD%E5%A5%B3%E5%8F%8B%E9%80%BC%E7%96%AF\"\n    },\n    {\n      \"id\": 28375223,\n      \"title\": \"吧友整活复联5康之王朝\",\n      \"url\": \"https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375223&amp;topic_name=%E5%90%A7%E5%8F%8B%E6%95%B4%E6%B4%BB%E5%A4%8D%E8%81%945%E5%BA%B7%E4%B9%8B%E7%8E%8B%E6%9C%9D\"\n    },\n    {\n      \"id\": 28375160,\n      \"title\": \"AI焦虑的解药是睡大觉\",\n      \"url\": \"https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375160&amp;topic_name=AI%E7%84%A6%E8%99%91%E7%9A%84%E8%A7%A3%E8%8D%AF%E6%98%AF%E7%9D%A1%E5%A4%A7%E8%A7%89\"\n    },\n    {\n      \"id\": 28376282,\n      \"title\": \"IG新阵容什么实力\",\n      \"url\": \"https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28376282&amp;topic_name=IG%E6%96%B0%E9%98%B5%E5%AE%B9%E4%BB%80%E4%B9%88%E5%AE%9E%E5%8A%9B\"\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:01:01.660Z",
+      "finishedAt": "2026-12-20T00:01:01.902Z"
+    },
+    {
+      "source": "steam",
+      "category": "steam",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"steam\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"url\": \"https://store.steampowered.com/app/730/CounterStrike_2/\",\n      \"title\": \"Counter-Strike 2\",\n      \"id\": \"https://store.steampowered.com/app/730/CounterStrike_2/\",\n      \"pubDate\": 1797724862101,\n      \"extra\": {\n        \"info\": \"716,834\"\n      }\n    },\n    {\n      \"url\": \"https://steamcommunity.com/app/2694490\",\n      \"title\": \"Path of Exile 2\",\n      \"id\": \"https://steamcommunity.com/app/2694490\",\n      \"pubDate\": 1797724862101,\n      \"extra\": {\n        \"info\": \"468,674\"\n      }\n    },\n    {\n      \"url\": \"https://store.ste\n...[summary 已截断，完整输出共 1334 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:01:01.160Z",
+          "finishedAt": "2026-12-20T00:01:02.111Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "Counter-Strike 2",
+        "Path of Exile 2",
+        "Dota 2"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"steam\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"url\": \"https://store.steampowered.com/app/730/CounterStrike_2/\",\n      \"title\": \"Counter-Strike 2\",\n      \"id\": \"https://store.steampowered.com/app/730/CounterStrike_2/\",\n      \"pubDate\": 1797724862101,\n      \"extra\": {\n        \"info\": \"716,834\"\n      }\n    },\n    {\n      \"url\": \"https://steamcommunity.com/app/2694490\",\n      \"title\": \"Path of Exile 2\",\n      \"id\": \"https://steamcommunity.com/app/2694490\",\n      \"pubDate\": 1797724862101,\n      \"extra\": {\n        \"info\": \"468,674\"\n      }\n    },\n    {\n      \"url\": \"https://store.steampowered.com/app/570/Dota_2/\",\n      \"title\": \"Dota 2\",\n      \"id\": \"https://store.steampowered.com/app/570/Dota_2/\",\n      \"pubDate\": 1797724862102,\n      \"extra\": {\n        \"info\": \"457,502\"\n      }\n    },\n    {\n      \"url\": \"https://store.steampowered.com/app/4262460/ROB_RUN/\",\n      \"title\": \"ROB RUN\",\n      \"id\": \"https://store.steampowered.com/app/4262460/ROB_RUN/\",\n      \"pubDate\": 1797724862102,\n      \"extra\": {\n        \"info\": \"341,091\"\n      }\n    },\n    {\n      \"url\": \"https://store.steampowered.com/app/3419430/Bongo_Cat/\",\n      \"title\": \"Bongo Cat\",\n      \"id\": \"https://store.steampowered.com/app/3419430/Bongo_Cat/\",\n      \"pubDate\": 1797724862102,\n      \"extra\": {\n        \"info\": \"183,999\"\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:01:01.160Z",
+      "finishedAt": "2026-12-20T00:01:02.111Z"
+    },
+    {
+      "source": "kaopu",
+      "category": "kaopu",
+      "envVars": [],
+      "retried": true,
+      "attempts": [
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"kaopu\\\": [GET] \\\"https://kaopustorage.blob.core.windows.net/news-prod/news_list_hans_0.json\\\": 409 Public access is not permitted on this storage account.\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:00:59.752Z",
+          "finishedAt": "2026-12-20T00:01:01.033Z"
+        },
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 15000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"kaopu\\\": [GET] \\\"https://kaopustorage.blob.core.windows.net/news-prod/news_list_hans_0.json\\\": 409 Public access is not permitted on this storage account.\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:01:01.033Z",
+          "finishedAt": "2026-12-20T00:01:02.152Z"
+        }
+      ],
+      "status": "nonzero",
+      "exitCode": 2,
+      "signal": null,
+      "timeoutMs": 15000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "{\"error\":\"Fetch failed for \\\"kaopu\\\": [GET] \\\"https://kaopustorage.blob.core.windows.net/news-prod/news_list_hans_0.json\\\": 409 Public access is not permitted on this storage account.\",\"code\":\"FETCH_ERROR\"}",
+      "stderr": "{\"error\":\"Fetch failed for \\\"kaopu\\\": [GET] \\\"https://kaopustorage.blob.core.windows.net/news-prod/news_list_hans_0.json\\\": 409 Public access is not permitted on this storage account.\",\"code\":\"FETCH_ERROR\"}\n",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:01:01.033Z",
+      "finishedAt": "2026-12-20T00:01:02.152Z"
+    },
+    {
+      "source": "toutiao",
+      "category": "toutiao",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"toutiao\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"7721005403115504178\",\n      \"title\": \"远程导弹六连射 日本为何肆无忌惮\",\n      \"url\": \"https://www.toutiao.com/trending/7721005403115504178/\",\n      \"extra\": {\n        \"icon\": \"https://p3-sign.toutiaoimg.com/top-static-files-outer/breaknews/8da32c5d-495a-4174-90b8-fe39dde53257~tplv-tt-origin:0:0.png?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800316800&x-signature=Q77NKvQo95Upa17MZK0HvUuj4us%3D\"\n      }\n    },\n    {\n      \"id\": \"7720963114124182067\",\n      \"title\": \"泽连斯基感谢日本追加35亿美元援助\",\n      \"url\": \"https://www.toutiao.com/trendin\n...[summary 已截断，完整输出共 1721 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:01:01.903Z",
+          "finishedAt": "2026-12-20T00:01:02.162Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "远程导弹六连射 日本为何肆无忌惮",
+        "泽连斯基感谢日本追加35亿美元援助",
+        "“三农”发展新图景"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"toutiao\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"7721005403115504178\",\n      \"title\": \"远程导弹六连射 日本为何肆无忌惮\",\n      \"url\": \"https://www.toutiao.com/trending/7721005403115504178/\",\n      \"extra\": {\n        \"icon\": \"https://p3-sign.toutiaoimg.com/top-static-files-outer/breaknews/8da32c5d-495a-4174-90b8-fe39dde53257~tplv-tt-origin:0:0.png?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800316800&x-signature=Q77NKvQo95Upa17MZK0HvUuj4us%3D\"\n      }\n    },\n    {\n      \"id\": \"7720963114124182067\",\n      \"title\": \"泽连斯基感谢日本追加35亿美元援助\",\n      \"url\": \"https://www.toutiao.com/trending/7720963114124182067/\",\n      \"extra\": {\n        \"icon\": \"https://p3-sign.toutiaoimg.com/top-static-files-outer/breaknews/8da32c5d-495a-4174-90b8-fe39dde53257~tplv-tt-origin:0:0.png?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800316800&x-signature=Q77NKvQo95Upa17MZK0HvUuj4us%3D\"\n      }\n    },\n    {\n      \"id\": \"7720932217950044186\",\n      \"title\": \"“三农”发展新图景\",\n      \"url\": \"https://www.toutiao.com/trending/7720932217950044186/\",\n      \"extra\": {\n        \"icon\": \"\"\n      }\n    },\n    {\n      \"id\": \"7721025755970293311\",\n      \"title\": \"中国好声音女歌手伍佳丽病逝 年仅40岁\",\n      \"url\": \"https://www.toutiao.com/trending/7721025755970293311/\",\n      \"extra\": {\n        \"icon\": \"\"\n      }\n    },\n    {\n      \"id\": \"7721159517651602987\",\n      \"title\": \"吴宜泽晋级苏格兰赛决赛\",\n      \"url\": \"https://www.toutiao.com/trending/7721159517651602987/\",\n      \"extra\": {\n        \"icon\": \"https://p3-sign.toutiaoimg.com/top-static-files-outer/breaknews/8da32c5d-495a-4174-90b8-fe39dde53257~tplv-tt-origin:0:0.png?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800316800&x-signature=Q77NKvQo95Upa17MZK0HvUuj4us%3D\"\n      }\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:01:01.903Z",
+      "finishedAt": "2026-12-20T00:01:02.162Z"
+    },
+    {
+      "source": "v2ex",
+      "category": "v2ex",
+      "envVars": [],
+      "retried": true,
+      "attempts": [
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"v2ex\\\": [GET] \\\"https://www.v2ex.com/feed/programmer.json\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:01:02.111Z",
+          "finishedAt": "2026-12-20T00:01:02.163Z"
+        },
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 15000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"v2ex\\\": [GET] \\\"https://www.v2ex.com/feed/share.json\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:01:02.163Z",
+          "finishedAt": "2026-12-20T00:01:02.261Z"
+        }
+      ],
+      "status": "nonzero",
+      "exitCode": 2,
+      "signal": null,
+      "timeoutMs": 15000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "{\"error\":\"Fetch failed for \\\"v2ex\\\": [GET] \\\"https://www.v2ex.com/feed/share.json\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}",
+      "stderr": "{\"error\":\"Fetch failed for \\\"v2ex\\\": [GET] \\\"https://www.v2ex.com/feed/share.json\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:01:02.163Z",
+      "finishedAt": "2026-12-20T00:01:02.261Z"
+    },
+    {
+      "source": "wallstreetcn",
+      "category": "wallstreetcn",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"wallstreetcn\\\": [GET] \\\"https://api-one.wallstcn.com/apiv1/content/lives?channel=global-channel&limit=30\\\": <no response> getaddrinfo ENOTFOUND api-one.wallstcn.com\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:01:02.162Z",
+          "finishedAt": "2026-12-20T00:01:02.272Z"
+        }
+      ],
+      "status": "nonzero",
+      "exitCode": 2,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "{\"error\":\"Fetch failed for \\\"wallstreetcn\\\": [GET] \\\"https://api-one.wallstcn.com/apiv1/content/lives?channel=global-channel&limit=30\\\": <no response> getaddrinfo ENOTFOUND api-one.wallstcn.com\",\"code\":\"FETCH_ERROR\"}",
+      "stderr": "{\"error\":\"Fetch failed for \\\"wallstreetcn\\\": [GET] \\\"https://api-one.wallstcn.com/apiv1/content/lives?channel=global-channel&limit=30\\\": <no response> getaddrinfo ENOTFOUND api-one.wallstcn.com\",\"code\":\"FETCH_ERROR\"}\n",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:01:02.162Z",
+      "finishedAt": "2026-12-20T00:01:02.272Z"
+    },
+    {
+      "source": "wallstreetcn-hot",
+      "category": "wallstreetcn",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"wallstreetcn-hot\\\": [GET] \\\"https://api-one.wallstcn.com/apiv1/content/articles/hot?period=all\\\": <no response> getaddrinfo ENOTFOUND api-one.wallstcn.com\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:01:02.261Z",
+          "finishedAt": "2026-12-20T00:01:02.292Z"
+        }
+      ],
+      "status": "nonzero",
+      "exitCode": 2,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "{\"error\":\"Fetch failed for \\\"wallstreetcn-hot\\\": [GET] \\\"https://api-one.wallstcn.com/apiv1/content/articles/hot?period=all\\\": <no response> getaddrinfo ENOTFOUND api-one.wallstcn.com\",\"code\":\"FETCH_ERROR\"}",
+      "stderr": "{\"error\":\"Fetch failed for \\\"wallstreetcn-hot\\\": [GET] \\\"https://api-one.wallstcn.com/apiv1/content/articles/hot?period=all\\\": <no response> getaddrinfo ENOTFOUND api-one.wallstcn.com\",\"code\":\"FETCH_ERROR\"}\n",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:01:02.261Z",
+      "finishedAt": "2026-12-20T00:01:02.292Z"
+    },
+    {
+      "source": "v2ex-share",
+      "category": "v2ex",
+      "envVars": [],
+      "retried": true,
+      "attempts": [
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"v2ex-share\\\": [GET] \\\"https://www.v2ex.com/feed/create.json\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:01:02.152Z",
+          "finishedAt": "2026-12-20T00:01:02.260Z"
+        },
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 15000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"v2ex-share\\\": [GET] \\\"https://www.v2ex.com/feed/share.json\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:01:02.260Z",
+          "finishedAt": "2026-12-20T00:01:02.299Z"
+        }
+      ],
+      "status": "nonzero",
+      "exitCode": 2,
+      "signal": null,
+      "timeoutMs": 15000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "{\"error\":\"Fetch failed for \\\"v2ex-share\\\": [GET] \\\"https://www.v2ex.com/feed/share.json\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}",
+      "stderr": "{\"error\":\"Fetch failed for \\\"v2ex-share\\\": [GET] \\\"https://www.v2ex.com/feed/share.json\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:01:02.260Z",
+      "finishedAt": "2026-12-20T00:01:02.299Z"
+    },
+    {
+      "source": "wallstreetcn-news",
+      "category": "wallstreetcn",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"wallstreetcn-news\\\": [GET] \\\"https://api-one.wallstcn.com/apiv1/content/information-flow?channel=global-channel&accept=article&limit=30\\\": <no response> getaddrinfo ENOTFOUND api-one.wallstcn.com\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:01:02.273Z",
+          "finishedAt": "2026-12-20T00:01:02.304Z"
+        }
+      ],
+      "status": "nonzero",
+      "exitCode": 2,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "{\"error\":\"Fetch failed for \\\"wallstreetcn-news\\\": [GET] \\\"https://api-one.wallstcn.com/apiv1/content/information-flow?channel=global-channel&accept=article&limit=30\\\": <no response> getaddrinfo ENOTFOUND api-one.wallstcn.com\",\"code\":\"FETCH_ERROR\"}",
+      "stderr": "{\"error\":\"Fetch failed for \\\"wallstreetcn-news\\\": [GET] \\\"https://api-one.wallstcn.com/apiv1/content/information-flow?channel=global-channel&accept=article&limit=30\\\": <no response> getaddrinfo ENOTFOUND api-one.wallstcn.com\",\"code\":\"FETCH_ERROR\"}\n",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:01:02.273Z",
+      "finishedAt": "2026-12-20T00:01:02.304Z"
+    },
+    {
+      "source": "wallstreetcn-quick",
+      "category": "wallstreetcn",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"wallstreetcn-quick\\\": [GET] \\\"https://api-one.wallstcn.com/apiv1/content/lives?channel=global-channel&limit=30\\\": <no response> getaddrinfo ENOTFOUND api-one.wallstcn.com\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:01:02.292Z",
+          "finishedAt": "2026-12-20T00:01:02.321Z"
+        }
+      ],
+      "status": "nonzero",
+      "exitCode": 2,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "{\"error\":\"Fetch failed for \\\"wallstreetcn-quick\\\": [GET] \\\"https://api-one.wallstcn.com/apiv1/content/lives?channel=global-channel&limit=30\\\": <no response> getaddrinfo ENOTFOUND api-one.wallstcn.com\",\"code\":\"FETCH_ERROR\"}",
+      "stderr": "{\"error\":\"Fetch failed for \\\"wallstreetcn-quick\\\": [GET] \\\"https://api-one.wallstcn.com/apiv1/content/lives?channel=global-channel&limit=30\\\": <no response> getaddrinfo ENOTFOUND api-one.wallstcn.com\",\"code\":\"FETCH_ERROR\"}\n",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:01:02.292Z",
+      "finishedAt": "2026-12-20T00:01:02.321Z"
+    },
+    {
+      "source": "weibo",
+      "category": "weibo",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"weibo\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"日本上空出现大量乌鸦宛如末日景象\",\n      \"title\": \"日本上空出现大量乌鸦宛如末日景象\",\n      \"url\": \"https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC%E4%B8%8A%E7%A9%BA%E5%87%BA%E7%8E%B0%E5%A4%A7%E9%87%8F%E4%B9%8C%E9%B8%A6%E5%AE%9B%E5%A6%82%E6%9C%AB%E6%97%A5%E6%99%AF%E8%B1%A1%23&t=31&band_rank=1&Refer=top\",\n      \"mobileUrl\": \"https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC%E4%B8%8A%E7%A9%BA%E5%87%BA%E7%8E%B0%E5%A4%A7%E9%87%8F%E4%B9%8C%E9%B8%A6%E5%AE%9B%E5%A6%82%E6%9C%AB%E6%97%A5%E6%99%AF%E8%B1%A1%23&t=31&band_rank=1&Refer=top\",\n      \"extra\": {\n        \"i\n...[summary 已截断，完整输出共 3004 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:01:02.300Z",
+          "finishedAt": "2026-12-20T00:01:02.613Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "日本上空出现大量乌鸦宛如末日景象",
+        "好声音学员伍佳丽离世",
+        "中国以自身发展为世界提供新机遇"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"weibo\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"日本上空出现大量乌鸦宛如末日景象\",\n      \"title\": \"日本上空出现大量乌鸦宛如末日景象\",\n      \"url\": \"https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC%E4%B8%8A%E7%A9%BA%E5%87%BA%E7%8E%B0%E5%A4%A7%E9%87%8F%E4%B9%8C%E9%B8%A6%E5%AE%9B%E5%A6%82%E6%9C%AB%E6%97%A5%E6%99%AF%E8%B1%A1%23&t=31&band_rank=1&Refer=top\",\n      \"mobileUrl\": \"https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC%E4%B8%8A%E7%A9%BA%E5%87%BA%E7%8E%B0%E5%A4%A7%E9%87%8F%E4%B9%8C%E9%B8%A6%E5%AE%9B%E5%A6%82%E6%9C%AB%E6%97%A5%E6%99%AF%E8%B1%A1%23&t=31&band_rank=1&Refer=top\",\n      \"extra\": {\n        \"icon\": {\n          \"url\": \"https://simg.s.weibo.com/moter/flags/2_0.png\",\n          \"scale\": 1.5\n        }\n      }\n    },\n    {\n      \"id\": \"好声音学员伍佳丽离世\",\n      \"title\": \"好声音学员伍佳丽离世\",\n      \"url\": \"https://s.weibo.com/weibo?q=%23%E5%A5%BD%E5%A3%B0%E9%9F%B3%E5%AD%A6%E5%91%98%E4%BC%8D%E4%BD%B3%E4%B8%BD%E7%A6%BB%E4%B8%96%23&t=31&band_rank=2&Refer=top\",\n      \"mobileUrl\": \"https://s.weibo.com/weibo?q=%23%E5%A5%BD%E5%A3%B0%E9%9F%B3%E5%AD%A6%E5%91%98%E4%BC%8D%E4%BD%B3%E4%B8%BD%E7%A6%BB%E4%B8%96%23&t=31&band_rank=2&Refer=top\",\n      \"extra\": {\n        \"icon\": {\n          \"url\": \"https://simg.s.weibo.com/moter/flags/2_0.png\",\n          \"scale\": 1.5\n        }\n      }\n    },\n    {\n      \"id\": \"中国以自身发展为世界提供新机遇\",\n      \"title\": \"中国以自身发展为世界提供新机遇\",\n      \"url\": \"https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BB%A5%E8%87%AA%E8%BA%AB%E5%8F%91%E5%B1%95%E4%B8%BA%E4%B8%96%E7%95%8C%E6%8F%90%E4%BE%9B%E6%96%B0%E6%9C%BA%E9%81%87%23&t=31&band_rank=3&Refer=top\",\n      \"mobileUrl\": \"https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BB%A5%E8%87%AA%E8%BA%AB%E5%8F%91%E5%B1%95%E4%B8%BA%E4%B8%96%E7%95%8C%E6%8F%90%E4%BE%9B%E6%96%B0%E6%9C%BA%E9%81%87%23&t=31&band_rank=3&Refer=top\",\n      \"extra\": {}\n    },\n    {\n      \"id\": \"特朗普称中国台湾让台当局气急败坏\",\n      \"title\": \"特朗普称中国台湾让台当局气急败坏\",\n      \"url\": \"https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E8%AE%A9%E5%8F%B0%E5%BD%93%E5%B1%80%E6%B0%94%E6%80%A5%E8%B4%A5%E5%9D%8F%23&t=31&band_rank=4&Refer=top\",\n      \"mobileUrl\": \"https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E8%AE%A9%E5%8F%B0%E5%BD%93%E5%B1%80%E6%B0%94%E6%80%A5%E8%B4%A5%E5%9D%8F%23&t=31&band_rank=4&Refer=top\",\n      \"extra\": {\n        \"icon\": {\n          \"url\": \"https://simg.s.weibo.com/moter/flags/2_0.png\",\n          \"scale\": 1.5\n        }\n      }\n    },\n    {\n      \"id\": \"章莹颖男友讲述遗体搜寻受阻原因\",\n      \"title\": \"章莹颖男友讲述遗体搜寻受阻原因\",\n      \"url\": \"https://s.weibo.com/weibo?q=%23%E7%AB%A0%E8%8E%B9%E9%A2%96%E7%94%B7%E5%8F%8B%E8%AE%B2%E8%BF%B0%E9%81%97%E4%BD%93%E6%90%9C%E5%AF%BB%E5%8F%97%E9%98%BB%E5%8E%9F%E5%9B%A0%23&t=31&band_rank=5&Refer=top\",\n      \"mobileUrl\": \"https://s.weibo.com/weibo?q=%23%E7%AB%A0%E8%8E%B9%E9%A2%96%E7%94%B7%E5%8F%8B%E8%AE%B2%E8%BF%B0%E9%81%97%E4%BD%93%E6%90%9C%E5%AF%BB%E5%8F%97%E9%98%BB%E5%8E%9F%E5%9B%A0%23&t=31&band_rank=5&Refer=top\",\n      \"extra\": {}\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:01:02.300Z",
+      "finishedAt": "2026-12-20T00:01:02.613Z"
+    },
+    {
+      "source": "xueqiu",
+      "category": "xueqiu",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"xueqiu\\\": [GET] \\\"https://stock.xueqiu.com/v5/stock/hot_stock/list.json?size=30&_type=10&type=10\\\": 400 \",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:01:02.304Z",
+          "finishedAt": "2026-12-20T00:01:02.695Z"
+        }
+      ],
+      "status": "nonzero",
+      "exitCode": 2,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "{\"error\":\"Fetch failed for \\\"xueqiu\\\": [GET] \\\"https://stock.xueqiu.com/v5/stock/hot_stock/list.json?size=30&_type=10&type=10\\\": 400 \",\"code\":\"FETCH_ERROR\"}",
+      "stderr": "{\"error\":\"Fetch failed for \\\"xueqiu\\\": [GET] \\\"https://stock.xueqiu.com/v5/stock/hot_stock/list.json?size=30&_type=10&type=10\\\": 400 \",\"code\":\"FETCH_ERROR\"}\n",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:01:02.304Z",
+      "finishedAt": "2026-12-20T00:01:02.695Z"
+    },
+    {
+      "source": "zaobao",
+      "category": "zaobao",
+      "envVars": [],
+      "retried": true,
+      "attempts": [
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"zaobao\\\": [GET] \\\"https://www.zaochenbao.com/realtime/\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:01:02.614Z",
+          "finishedAt": "2026-12-20T00:01:02.664Z"
+        },
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 15000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"zaobao\\\": [GET] \\\"https://www.zaochenbao.com/realtime/\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:01:02.664Z",
+          "finishedAt": "2026-12-20T00:01:02.701Z"
+        }
+      ],
+      "status": "nonzero",
+      "exitCode": 2,
+      "signal": null,
+      "timeoutMs": 15000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "{\"error\":\"Fetch failed for \\\"zaobao\\\": [GET] \\\"https://www.zaochenbao.com/realtime/\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}",
+      "stderr": "{\"error\":\"Fetch failed for \\\"zaobao\\\": [GET] \\\"https://www.zaochenbao.com/realtime/\\\": <no response> ECONNREFUSED: Unable to connect. Is the computer able to access the url?\",\"code\":\"FETCH_ERROR\"}\n",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:01:02.664Z",
+      "finishedAt": "2026-12-20T00:01:02.701Z"
+    },
+    {
+      "source": "xueqiu-hotstock",
+      "category": "xueqiu",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "nonzero",
+          "exitCode": 2,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "{\"error\":\"Fetch failed for \\\"xueqiu-hotstock\\\": [GET] \\\"https://stock.xueqiu.com/v5/stock/hot_stock/list.json?size=30&_type=10&type=10\\\": 400 \",\"code\":\"FETCH_ERROR\"}\n",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:01:02.321Z",
+          "finishedAt": "2026-12-20T00:01:02.706Z"
+        }
+      ],
+      "status": "nonzero",
+      "exitCode": 2,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "{\"error\":\"Fetch failed for \\\"xueqiu-hotstock\\\": [GET] \\\"https://stock.xueqiu.com/v5/stock/hot_stock/list.json?size=30&_type=10&type=10\\\": 400 \",\"code\":\"FETCH_ERROR\"}",
+      "stderr": "{\"error\":\"Fetch failed for \\\"xueqiu-hotstock\\\": [GET] \\\"https://stock.xueqiu.com/v5/stock/hot_stock/list.json?size=30&_type=10&type=10\\\": 400 \",\"code\":\"FETCH_ERROR\"}\n",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:01:02.321Z",
+      "finishedAt": "2026-12-20T00:01:02.706Z"
+    },
+    {
+      "source": "zhihu",
+      "category": "zhihu",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"zhihu\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"2117742550350160135\",\n      \"title\": \"如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？\",\n      \"extra\": {\n        \"info\": \"584 万热度\",\n        \"hover\": \"当地时间 18 日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国几乎不生产芯片，准确地说，芯片是在中国台湾生产的。特朗普说：「我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。」 美国总统 特朗普：我们几乎不生产芯片，芯片是在中国生产的，我一直在关注大家关于芯片和保护措施的讨论，却没有人提到这一点。大家都以为，「哦，芯片是我们生产的」。但事实并非如此。芯片是在大家一直讨论的那个国家生产的，准确地说，是在中国台湾生产的，就是在中国生产的。有人说要保护芯片产业，但什么都不容易，我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。要记住，芯片是在台湾生产的，是在中国生产的。 （来源：央视新闻）特朗普：不把芯片卖给生产它的地方很荒唐\"\n      },\n      \"url\": \"h\n...[summary 已截断，完整输出共 3314 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:01:02.696Z",
+          "finishedAt": "2026-12-20T00:01:02.946Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？",
+        "日本关西经济界代表团将访问北京，访华团规模约 80 人，释放了哪些信号？哪些信息值得关注？",
+        "「004 型航母」会成为全球史上最大战舰吗？"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"zhihu\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": \"2117742550350160135\",\n      \"title\": \"如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？\",\n      \"extra\": {\n        \"info\": \"584 万热度\",\n        \"hover\": \"当地时间 18 日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国几乎不生产芯片，准确地说，芯片是在中国台湾生产的。特朗普说：「我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。」 美国总统 特朗普：我们几乎不生产芯片，芯片是在中国生产的，我一直在关注大家关于芯片和保护措施的讨论，却没有人提到这一点。大家都以为，「哦，芯片是我们生产的」。但事实并非如此。芯片是在大家一直讨论的那个国家生产的，准确地说，是在中国台湾生产的，就是在中国生产的。有人说要保护芯片产业，但什么都不容易，我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。要记住，芯片是在台湾生产的，是在中国生产的。 （来源：央视新闻）特朗普：不把芯片卖给生产它的地方很荒唐\"\n      },\n      \"url\": \"https://www.zhihu.com/question/2117742550350160135\"\n    },\n    {\n      \"id\": \"2117654940298638639\",\n      \"title\": \"日本关西经济界代表团将访问北京，访华团规模约 80 人，释放了哪些信号？哪些信息值得关注？\",\n      \"extra\": {\n        \"info\": \"244 万热度\",\n        \"hover\": \"参考消息援引新加坡《联合早报》网站 12 月 19 日援引日本共同社报道，日本关西经济界代表团明起访问北京。 据报道，日本关西经济联合会（关经联）、大阪商工会议所（大商）等关西经济界将派遣代表团，于 12 月 20 日至 22 日访问北京。 报道称，在中日关系冷却的背景下，日本经济界正试图在政治之外寻找展开对话的突破口。 报道说，访华团规模约 80 人，由关经联会长松本正义（住友电工董事长）和大商主席鸟井信吾（三得利控股副董事长）共同担任团长。关西经济同友会以及京都、神户的商工会议所高层也计划参加。 松本正义 15 日受访时说：「中国有很多日本企业的工厂，双方是无法切割的关系。想要表达的是希望让经济界仍能像以往一样开展活动。」 据报道，日本关西经济界在历史上与中国联系深厚。自 1971 年中日邦交正常化之前起，已累计 8 次派遣访华团。 报道称，日本首相高市早苗去年 11 月发表「台湾有事」相关言论后，中日关系跌入低谷。「日本代表团明起访华」\"\n      },\n      \"url\": \"https://www.zhihu.com/question/2117654940298638639\"\n    },\n    {\n      \"id\": \"2007777533496677142\",\n      \"title\": \"「004 型航母」会成为全球史上最大战舰吗？\",\n      \"extra\": {\n        \"info\": \"160 万热度\",\n        \"hover\": \"大陆所有武器技术超越美国，就这一两年的事？ 台军前舰长黄征辉曾断言，大陆第四艘航母「004 型航母」将成为全球史上最大战舰，超过美军福特号航母的 10 万吨，且大概率将采用核动力系统。 美军可能只剩 2 款武器有优势，分别是核动力潜艇与战略轰炸机，但如果解放军新型 096 型核潜艇与轰 -20 战略轰炸机都问世，就代表大陆所有武器技术都已超越美国。\"\n      },\n      \"url\": \"https://www.zhihu.com/question/2007777533496677142\"\n    },\n    {\n      \"id\": \"2117644265862067478\",\n      \"title\": \"郑州一烧烤店遭同行刷近千条恶意差评，3 元一条的差评拖垮 60 万的小店，暴露出哪些问题？商家该如何维权？\",\n      \"extra\": {\n        \"info\": \"159 万热度\",\n        \"hover\": \"一条恶意差评只要 3 元，但当成百上千条差评被有组织地砸向同一家店，4 个月就足以让一家投入 60 万元的店铺关门。商家反馈，大规模的恶意差评会对店铺带来毁灭性影响。 图片来源：视觉中国（图文无关） 近期，外卖恶意差评黑灰产受到关注。恶意差评正以极低成本、极高杀伤力精准打击商家。另一方面，执法部门和外卖平台正在加强对差评黑灰产的打击和治理。 今年 6 月，郑州烧烤店主宋先生开设了外卖为主的烧烤店。他对第一财经记者表示，当时夏季正值烧烤旺季，店铺开业第二周即达到日均 200 单、日营业额超 1 万元。 但这一情况并未持续。从开业第三周起，上述店铺开始收到大量恶意差评。宋先生表示，这类恶意差评的特征为电话空号、餐品送达后无人领取却直接给出差评，且评论内容缺乏真实情绪，不像正常顾客反馈。 另一方面，宋先生表示，此类差评主要针对「食品安全」维度，该维度在平台的评分体系中占比 20%，属于最重要的维度之一，「一条严重的食安差评即可将新店整体评分拉低至 4.3 分，两三条就能导致店铺评分崩盘。」 在店铺开展经营约半个月至闭店前的两三个月内，店铺累计收到近 1000 条此类有预谋的差评，日均 5 条，店铺评分从 4.8 分跌至 4.3 分。宋先生通过连锁品牌渠道向平台反馈后，平台人工删除了部分恶意差评导致的食安扣分记录。尽管评分恢复，但订单量并未回升。宋先生表示，原因主要在于用户看到店铺的历史差评会产生负面固有印象因此流失。店铺 8 月中旬起订单量急剧下降直至几乎为零，宋先生最终在 2026 年 9 月选择关店。 面对大规模恶意差评，宋先生选择报警。后续警方查实攻击来源为另一连锁烧烤品牌。该品牌在各类社交群中派单，接单者根据要求刷差评并且按单结算。 宋先生表示，烧烤外卖行业竞争激烈，部分品牌惯用恶意刷单手段打击对手。据他了解，洛阳、南京、佛山、长沙等地的同行也遭受同一品牌的类似攻击。同时，此类新型网络犯罪隐蔽性强，维权难度高于传统纠纷。目前，宋先生重新开了一家店，主做海鲜品类。 \"\n      },\n      \"url\": \"https://www.zhihu.com/question/2117644265862067478\"\n    },\n    {\n      \"id\": \"2117672568681522061\",\n      \"title\": \"为什么哈尔滨宰销病猪格外引发舆论的长期关注？这和往期其它的食安问题有什么不同？\",\n      \"extra\": {\n        \"info\": \"156 万热度\",\n        \"hover\": \"12 月 19 日，针对哈尔滨市濒死病猪非法屠宰销售事件，国务院食安办、公安部、农业农村部、市场监管总局约谈哈尔滨市人民政府主要负责人。 约谈要求，哈尔滨市人民政府要严格落实「四个最严」要求，切实扛起属地责任，深挖彻查事件来龙去脉，及时回应社会关切，严惩重处违法犯罪行为，依法依规依纪对所有涉及人员严肃追责问责。并举一反三，深挖问题根源，堵塞监管漏洞，切实保障肉品质量安全。 国务院食安办将会同相关部门对哈尔滨市整改落实情况全程跟踪督办。\"\n      },\n      \"url\": \"https://www.zhihu.com/question/2117672568681522061\"\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:01:02.696Z",
+      "finishedAt": "2026-12-20T00:01:02.946Z"
+    },
+    {
+      "source": "sspai",
+      "category": "sspai",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "success",
+          "exitCode": 0,
+          "signal": null,
+          "timeoutMs": 10000,
+          "error": null,
+          "stderr": "",
+          "stdout": "{\n  \"source\": \"sspai\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": 120727,\n      \"title\": \"社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物\",\n      \"url\": \"https://sspai.com/post/120727\"\n    },\n    {\n      \"id\": 120587,\n      \"title\": \"具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性\",\n      \"url\": \"https://sspai.com/post/120587\"\n    },\n    {\n      \"id\": 120730,\n      \"title\": \"这个跨年夜，来贵阳和科技一起过节\",\n      \"url\": \"https://sspai.com/post/120730\"\n    },\n    {\n      \"id\": 120675,\n      \"title\": \"派评 | 近期值得关注的 App\",\n      \"url\": \"https://sspai.com/post/120675\"\n    },\n    {\n      \"id\": 120661,\n      \"title\": \"从 iPh\n...[summary 已截断，完整输出共 693 字符，见原始数据目录]",
+          "startedAt": "2026-12-20T00:01:01.152Z",
+          "finishedAt": "2026-12-20T00:01:08.423Z"
+        }
+      ],
+      "status": "success",
+      "exitCode": 0,
+      "signal": null,
+      "timeoutMs": 10000,
+      "count": 5,
+      "sampleTitles": [
+        "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
+        "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+        "这个跨年夜，来贵阳和科技一起过节"
+      ],
+      "error": null,
+      "stderr": "",
+      "stdout": "{\n  \"source\": \"sspai\",\n  \"count\": 5,\n  \"items\": [\n    {\n      \"id\": 120727,\n      \"title\": \"社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物\",\n      \"url\": \"https://sspai.com/post/120727\"\n    },\n    {\n      \"id\": 120587,\n      \"title\": \"具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性\",\n      \"url\": \"https://sspai.com/post/120587\"\n    },\n    {\n      \"id\": 120730,\n      \"title\": \"这个跨年夜，来贵阳和科技一起过节\",\n      \"url\": \"https://sspai.com/post/120730\"\n    },\n    {\n      \"id\": 120675,\n      \"title\": \"派评 | 近期值得关注的 App\",\n      \"url\": \"https://sspai.com/post/120675\"\n    },\n    {\n      \"id\": 120661,\n      \"title\": \"从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验\",\n      \"url\": \"https://sspai.com/post/120661\"\n    }\n  ]\n}\n",
+      "startedAt": "2026-12-20T00:01:01.152Z",
+      "finishedAt": "2026-12-20T00:01:08.423Z"
+    },
+    {
+      "source": "solidot",
+      "category": "solidot",
+      "envVars": [],
+      "retried": false,
+      "attempts": [
+        {
+          "status": "timeout",
+          "exitCode": null,
+          "signal": "SIGTERM",
+          "timeoutMs": 10000,
+          "error": "Timed out after 10000ms",
+          "stderr": "",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:01:00.941Z",
+          "finishedAt": "2026-12-20T00:01:10.950Z"
+        }
+      ],
+      "status": "timeout",
+      "exitCode": null,
+      "signal": "SIGTERM",
+      "timeoutMs": 10000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "Timed out after 10000ms",
+      "stderr": "",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:01:00.941Z",
+      "finishedAt": "2026-12-20T00:01:10.950Z"
+    },
+    {
+      "source": "hackernews",
+      "category": "hackernews",
+      "envVars": [],
+      "retried": true,
+      "attempts": [
+        {
+          "status": "timeout",
+          "exitCode": null,
+          "signal": "SIGTERM",
+          "timeoutMs": 10000,
+          "error": "Timed out after 10000ms",
+          "stderr": "",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:00:59.114Z",
+          "finishedAt": "2026-12-20T00:01:09.119Z"
+        },
+        {
+          "status": "timeout",
+          "exitCode": null,
+          "signal": "SIGTERM",
+          "timeoutMs": 15000,
+          "error": "Timed out after 15000ms",
+          "stderr": "",
+          "stdout": "",
+          "startedAt": "2026-12-20T00:01:09.119Z",
+          "finishedAt": "2026-12-20T00:01:24.126Z"
+        }
+      ],
+      "status": "timeout",
+      "exitCode": null,
+      "signal": "SIGTERM",
+      "timeoutMs": 15000,
+      "count": 0,
+      "sampleTitles": [],
+      "error": "Timed out after 15000ms",
+      "stderr": "",
+      "stdout": "",
+      "startedAt": "2026-12-20T00:01:09.119Z",
+      "finishedAt": "2026-12-20T00:01:24.126Z"
+    }
+  ],
+  "previous": {
+    "date": "2026-12-19",
+    "counts": {
+      "success": 35,
+      "nonzero": 18,
+      "timeout": 5,
+      "empty": 7,
+      "badjson": 0,
+      "skipenv": 1,
+      "aborted": 0
+    }
+  },
+  "diff": {
+    "previousDate": "2026-12-19",
+    "successDelta": 3,
+    "recoveredSources": [
+      "github",
+      "github-trending-today",
+      "steam"
+    ],
+    "lostSources": []
+  }
+}
